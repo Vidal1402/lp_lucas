@@ -94,11 +94,11 @@ export function SectionHeader({
   );
 }
 
-export function NumberBadge({ n, tone = "light" }: { n: number; tone?: "light" | "forest" }) {
+export function NumberBadge({ n, tone = "light" }: { n: number; tone?: "light" | "lime" }) {
   return (
     <span
       className={`inline-flex h-7 items-center rounded-full px-3 text-sm font-medium ${
-        tone === "forest" ? "bg-white/10 text-lime" : "bg-lime-soft text-forest"
+        tone === "lime" ? "bg-lime text-forest-deep" : "bg-lime-soft text-forest"
       }`}
     >
       {String(n).padStart(2, "0")}
@@ -106,9 +106,15 @@ export function NumberBadge({ n, tone = "light" }: { n: number; tone?: "light" |
   );
 }
 
-export function SparkleBubble() {
+const bubbleTones = {
+  cream: "bg-cream text-forest",
+  white: "bg-white text-forest",
+  glass: "bg-white/10 text-lime",
+};
+
+export function SparkleBubble({ tone = "cream" }: { tone?: keyof typeof bubbleTones }) {
   return (
-    <span className="flex size-10 items-center justify-center rounded-full bg-cream text-forest">
+    <span className={`flex size-10 items-center justify-center rounded-full ${bubbleTones[tone]}`}>
       <Sparkle className="size-3.5" />
     </span>
   );

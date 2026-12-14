@@ -244,3 +244,58 @@ export const servicesPage = {
     button: { label: "Agendar conversa inicial", href: "/contato" },
   },
 };
+
+export const aboutPage = {
+  meta: {
+    title: "Sobre a Vértice",
+    description: "Conheça a missão, a abordagem e os valores da Vértice, consultoria que transforma desafios complexos em prioridades claras.",
+  },
+  hero: {
+    eyebrow: "Sobre a Vértice",
+    title: "Toda boa estratégia começa",
+    accent: "entendendo o seu negócio.",
+    body: "Acreditamos que a melhor consultoria é colaborativa, clara e prática. Por isso cada projeto começa ouvindo de verdade as pessoas, os desafios e as metas.",
+    cta: { label: "Trabalhe com a gente", href: "/contato" },
+    chip: "Clareza. Calma. Real.",
+    image: "/images/about-hero.jpg",
+    imageAlt: "Equipe conversando em pé diante de um quadro de ideias",
+  },
+  mission: {
+    eyebrow: "Nossa missão",
+    statement: "Tornar o progresso das empresas mais alcançável, transformando desafios complexos em prioridades claras e ação prática.",
+  },
+  approach: {
+    eyebrow: "Nossa abordagem",
+    steps: [
+      "Ouvir com atenção.",
+      "Entender o contexto.",
+      "Questionar suposições.",
+      "Focar no que importa.",
+      "Montar um plano que o time consegue executar.",
+    ],
+  },
+  values: {
+    eyebrow: "Nossos valores",
+    title: "O que guia",
+    accent: "cada projeto.",
+    intro: "Quatro princípios definem como pensamos, como trabalhamos com o seu time e como medimos o sucesso.",
+    items: [
+      { title: "Clareza", body: "Tornamos ideias complexas mais fáceis de entender e de colocar em prática." },
+      { title: "Integridade", body: "Falamos com franqueza, protegemos a confiança e defendemos o que é certo para o cliente." },
+      { title: "Parceria", body: "Trabalhamos junto com as suas pessoas, não por cima delas." },
+      { title: "Progresso", body: "Valorizamos resultados que fazem diferença, não atividade por si só." },
+    ],
+  },
+  impact: {
+    eyebrow: "O valor da clareza",
+    title: "Experiência por trás",
+    accent: "de cada recomendação.",
+    intro: "Um retrato da visão que o nosso time leva para cada projeto.",
+  },
+  cta: {
+    title: "Vamos avançar,",
+    accent: "juntos.",
+    body: "Conheça as pessoas por trás da Vértice e veja como o nosso time pode apoiar o próximo passo do seu negócio.",
+    button: { label: "Conheça a equipe", href: "/equipe" },
+  },
+};

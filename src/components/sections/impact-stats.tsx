@@ -2,11 +2,13 @@ import { home } from "@/content/site";
 import { Section, SectionHeader } from "@/components/ui/section";
 import { Reveal } from "@/components/ui/reveal";
 
-export function ImpactStats() {
+type Header = { eyebrow: string; title: string; accent: string; intro: string };
+
+export function ImpactStats({ header = home.impact, className }: { header?: Header; className?: string }) {
   const s = home.impact;
   return (
-    <Section>
-      <SectionHeader eyebrow={s.eyebrow} title={s.title} accent={s.accent} intro={s.intro} />
+    <Section className={className}>
+      <SectionHeader eyebrow={header.eyebrow} title={header.title} accent={header.accent} intro={header.intro} />
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {s.stats.map((stat, i) => (
           <Reveal key={stat.title} delay={0.05 * i} className="h-full">
