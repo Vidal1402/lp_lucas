@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { navLinks } from "@/content/site";
+import { isActivePath } from "@/lib/nav";
 import { PillButton } from "@/components/ui/pill-button";
 import { Logo } from "./logo";
 
@@ -12,7 +13,7 @@ export function Navbar() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
 
-  const isActive = (href: string) => pathname === href || pathname.startsWith(`${href}/`);
+  const isActive = (href: string) => isActivePath(pathname, href);
 
   return (
     <header className="sticky top-0 z-50 border-b border-black/[0.06] bg-white">
@@ -72,7 +73,7 @@ export function Navbar() {
           >
             <ul className="flex flex-col gap-1 px-5 pt-2 pb-6">
               {[{ label: "Início", href: "/" }, ...navLinks].map((link) => {
-                const active = link.href === "/" ? pathname === "/" : isActive(link.href);
+                const active = isActive(link.href);
                 return (
                   <li key={link.href}>
                     <Link

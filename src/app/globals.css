@@ -49,6 +49,19 @@
   }
 }
 
+@utility text-page-title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 38px;
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+
+  @media (width >= 64rem) {
+    font-size: 58px;
+    line-height: 1.04;
+  }
+}
+
 @utility text-h2 {
   font-family: var(--font-display);
   font-weight: 500;

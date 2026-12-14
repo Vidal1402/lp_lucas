@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { brand, navLinks, socialLinks } from "@/content/site";
+import { brand, socialLinks } from "@/content/site";
 import { PillButton } from "@/components/ui/pill-button";
+import { FooterNav } from "./footer-nav";
 import { Logo } from "./logo";
 
 function Column({ title, children }: { title: string; children: React.ReactNode }) {
@@ -26,13 +27,7 @@ export function Footer() {
 
           <div className="grid gap-9 rounded-[28px] border border-white/10 bg-white/5 p-9 sm:grid-cols-3 lg:w-[752px]">
             <Column title="Links rápidos">
-              {[{ label: "Início", href: "/" }, ...navLinks].map((link) => (
-                <li key={link.href}>
-                  <Link href={link.href} className="transition-colors hover:text-white">
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
+              <FooterNav />
             </Column>
             <Column title="Contato">
               <li>
