@@ -6,7 +6,8 @@ import { Minus, Plus } from "lucide-react";
 
 type Item = { q: string; a: string };
 
-export function FaqAccordion({ items }: { items: Item[] }) {
+export function FaqAccordion({ items, onCream = false }: { items: Item[]; onCream?: boolean }) {
+  const openSurface = onCream ? "border-cream-strong bg-white" : "border-cream-strong bg-cream";
   const [open, setOpen] = useState<Set<number>>(new Set());
   const baseId = useId();
 
@@ -27,7 +28,7 @@ export function FaqAccordion({ items }: { items: Item[] }) {
           <li
             key={item.q}
             className={`rounded-[20px] border transition-colors duration-300 ${
-              isOpen ? "border-cream-strong bg-cream" : "border-line bg-white"
+              isOpen ? openSurface : "border-line bg-white"
             }`}
           >
             <h3>

@@ -299,3 +299,91 @@ export const aboutPage = {
     button: { label: "Conheça a equipe", href: "/equipe" },
   },
 };
+
+export type Plan = {
+  name: string;
+  description: string;
+  price: string;
+  unit: string;
+  features: string[];
+  cta: { label: string; href: string };
+  badge?: string;
+};
+
+export const pricingPage = {
+  meta: {
+    title: "Preços e formatos",
+    description: "Sessão estratégica, rota de avanço ou acompanhamento contínuo: conheça os formatos de trabalho da Vértice e os valores iniciais.",
+  },
+  hero: {
+    eyebrow: "Formatos de trabalho",
+    title: "O nível certo de apoio",
+    accent: "para o seu próximo passo.",
+    body: "Comece com algo pontual ou construa uma parceria de longo prazo. Indicamos o formato ideal com base nas suas metas, no prazo e no escopo.",
+    cta: { label: "Proposta sob medida", href: "/contato" },
+    chip: "Preço claro. Proposta escrita.",
+    image: "/images/pricing-hero.jpg",
+    imageAlt: "Três profissionais revisando e assinando uma proposta em uma mesa",
+  },
+  plans: {
+    eyebrow: "Formas simples de trabalhar juntos",
+    title: "Escolha um ponto de partida.",
+    accent: "O resto a gente ajusta.",
+    featured: 1,
+    items: [
+      {
+        name: "Sessão Estratégica",
+        description: "Uma sessão de trabalho focada para esclarecer um desafio, testar uma ideia ou definir as próximas prioridades.",
+        price: "R$ 1.490",
+        unit: "Valor inicial · por sessão",
+        features: ["Questionário prévio de diagnóstico", "Consultoria de 90 minutos", "Resumo das recomendações", "Próximos passos sugeridos"],
+        cta: { label: "Agendar sessão estratégica", href: "/contato" },
+      },
+      {
+        name: "Rota de Avanço",
+        badge: "Mais popular",
+        description: "Um projeto estruturado para empresas prontas para definir um caminho de crescimento mais claro.",
+        price: "R$ 7.500",
+        unit: "Valor inicial · por projeto",
+        features: ["Análise do negócio e do mercado", "Mapa de oportunidades e prioridades", "Roteiro estratégico", "Apresentação para a liderança"],
+        cta: { label: "Conversar sobre a rota", href: "/contato" },
+      },
+      {
+        name: "Acompanhamento Contínuo",
+        description: "Apoio estratégico recorrente para líderes que querem um parceiro experiente enquanto executam.",
+        price: "Sob medida",
+        unit: "Projeto personalizado",
+        features: ["Reuniões de acompanhamento", "Revisão de progresso e prioridades", "Apoio à tomada de decisão", "Recomendações contínuas"],
+        cta: { label: "Falar com o time", href: "/contato" },
+      },
+    ] satisfies Plan[],
+    note: "Todos os valores são pontos de partida, em reais. O investimento final depende do escopo, da complexidade e do prazo. Uma proposta escrita confirma entregas e valores antes de começar.",
+  },
+  faq: {
+    eyebrow: "Dúvidas sobre preços",
+    title: "Boas perguntas",
+    accent: "antes de fechar negócio.",
+    intro: "Respostas claras sobre escopo, valores e como começar.",
+    cta: { label: "Pedir proposta sob medida", href: "/contato" },
+    items: [
+      {
+        q: "Posso pedir um escopo personalizado?",
+        a: "Sim. Se nenhum formato encaixa exatamente, montamos uma proposta a partir dos seus objetivos, do prazo e do orçamento disponível.",
+      },
+      {
+        q: "Os valores listados são finais?",
+        a: "São pontos de partida. O valor final é confirmado em uma proposta escrita, depois de entendermos o escopo e a complexidade do projeto.",
+      },
+      {
+        q: "Posso começar com uma única sessão?",
+        a: "Pode. Muitos clientes começam pela Sessão Estratégica e só depois decidem se faz sentido avançar para um projeto maior.",
+      },
+    ],
+  },
+  cta: {
+    title: "Precisa de algo",
+    accent: "mais personalizado?",
+    body: "Conte seus objetivos e restrições. Desenhamos um formato de trabalho e enviamos uma proposta por escrito.",
+    button: { label: "Pedir proposta sob medida", href: "/contato" },
+  },
+};
