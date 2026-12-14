@@ -387,3 +387,50 @@ export const pricingPage = {
     button: { label: "Pedir proposta sob medida", href: "/contato" },
   },
 };
+
+export const processPage = {
+  meta: {
+    title: "Nosso processo",
+    description: "Descobrir, definir e entregar: veja como a Vértice conduz cada projeto e os compromissos que assumimos com cada cliente.",
+  },
+  hero: {
+    eyebrow: "Nosso processo",
+    title: "Um método cuidadoso.",
+    accent: "Um caminho prático para avançar.",
+    body: "Deixamos o trabalho claro desde o início, para o seu time saber o que estamos resolvendo, por que isso importa e o que vem a seguir.",
+    cta: { label: "Comece seu projeto", href: "/contato" },
+    chip: "Descobrir. Definir. Entregar.",
+    image: "/images/process-hero.jpg",
+    imageAlt: "Duas pessoas desenhando um plano em um quadro branco",
+  },
+  phases: {
+    eyebrow: "Três fases claras",
+    title: "Da descoberta",
+    accent: "à entrega.",
+    intro: "Todo projeto segue a mesma estrutura, ajustada ao tamanho do seu desafio.",
+    steps: [
+      { title: "Descobrir", body: "Entendemos o seu negócio, as metas, os desafios e o contexto por trás das próximas decisões." },
+      { title: "Definir", body: "Transformamos o que aprendemos em um conjunto focado de prioridades, recomendações e indicadores de sucesso." },
+      { title: "Entregar", body: "Trabalhamos com o seu time para colocar o plano em prática, revisar o progresso e ajustar onde for preciso." },
+    ],
+  },
+  expect: {
+    eyebrow: "O que você pode esperar",
+    title: "Um processo visível,",
+    accent: "mensurável e confiável.",
+    intro: "Cinco compromissos que assumimos com cada cliente, da primeira conversa à revisão final.",
+    items: [
+      { title: "Comunicação clara", body: "Você sempre sabe no que estamos trabalhando, o que aprendemos e o que vem depois." },
+      { title: "Escopo e marcos combinados", body: "Confirmamos objetivos, entregas e prazos por escrito antes de o trabalho começar." },
+      { title: "Sessões colaborativas", body: "Seu time participa do começo ao fim, então o raciocínio é compartilhado e o plano é de todos." },
+      { title: "Entregas práticas", body: "Roteiros, recomendações e ferramentas que as suas pessoas usam já no dia seguinte." },
+      { title: "Revisões de progresso", body: "Encontros agendados para medir o avanço em relação às metas e ajustar a abordagem." },
+    ],
+  },
+  cta: {
+    title: "Pronto para começar",
+    accent: "o seu projeto?",
+    body: "Conte onde você está hoje. Desenhamos um próximo passo claro e indicamos o formato de trabalho certo.",
+    button: { label: "Comece seu projeto", href: "/contato" },
+  },
+};

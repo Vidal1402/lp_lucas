@@ -89,7 +89,15 @@ export function SectionHeader({
         <Eyebrow tone={tone}>{eyebrow}</Eyebrow>
         <TwoToneTitle title={title} accent={accent} tone={tone} />
       </div>
-      {intro && <p className={`text-lead max-w-[440px] ${tone === "dark" ? "text-white/70" : "text-muted"}`}>{intro}</p>}
+      {intro && (
+        <p
+          className={`text-lead ${layout === "left" ? "max-w-[620px]" : "max-w-[440px]"} ${
+            tone === "dark" ? "text-white/70" : "text-muted"
+          }`}
+        >
+          {intro}
+        </p>
+      )}
     </Reveal>
   );
 }
