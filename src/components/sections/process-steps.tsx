@@ -24,10 +24,10 @@ export function ProcessSteps({
   return (
     <Section className="bg-forest">
       <SectionHeader layout="left" tone="dark" eyebrow={eyebrow} title={title} accent={accent} intro={intro} />
-      <div className="grid items-start gap-4 lg:grid-cols-3">
+      <div className="grid gap-4 lg:grid-cols-3">
         {steps.map((step, i) => (
-          <Reveal key={step.title} delay={0.05 * i}>
-            <article className="flex flex-col gap-7 rounded-3xl bg-white p-8">
+          <Reveal key={step.title} delay={0.05 * i} className="h-full">
+            <article className="flex h-full flex-col gap-7 rounded-3xl bg-white p-8">
               <div className="flex items-center gap-3.5">
                 <span className="text-h2 text-forest">{String(i + 1).padStart(2, "0")}</span>
                 <span className="h-px flex-1 bg-cream-strong" />

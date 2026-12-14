@@ -7,10 +7,10 @@ export function ImpactStats() {
   return (
     <Section>
       <SectionHeader eyebrow={s.eyebrow} title={s.title} accent={s.accent} intro={s.intro} />
-      <div className="grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {s.stats.map((stat, i) => (
-          <Reveal key={stat.title} delay={0.05 * i}>
-            <article className="flex flex-col gap-[18px] rounded-3xl border border-line bg-white p-7">
+          <Reveal key={stat.title} delay={0.05 * i} className="h-full">
+            <article className="flex h-full flex-col gap-[18px] rounded-3xl border border-line bg-white p-7">
               <p className="font-display text-[56px] leading-none font-medium tracking-[-0.035em] text-ink lg:text-[64px]">
                 {stat.value}
               </p>

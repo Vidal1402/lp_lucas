@@ -10,18 +10,18 @@ export function ServicesOverview() {
   return (
     <Section className="bg-cream">
       <SectionHeader eyebrow={s.eyebrow} title={s.title} accent={s.accent} intro={s.intro} />
-      <div className="grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {services.map((service, i) => {
           const featured = i === 0;
           return (
-            <Reveal key={service.slug} delay={0.05 * i}>
+            <Reveal key={service.slug} delay={0.05 * i} className="h-full">
               <Link
                 href={`/servicos#${service.slug}`}
-                className={`group flex flex-col gap-6 rounded-3xl p-3 transition-transform duration-300 hover:-translate-y-1 ${
+                className={`group flex h-full flex-col gap-6 rounded-3xl p-3 transition-transform duration-300 hover:-translate-y-1 ${
                   featured ? "bg-forest" : "border border-line bg-white"
                 }`}
               >
-                <div className="flex min-h-[190px] flex-col gap-2.5 px-3.5 pt-4">
+                <div className="flex min-h-[190px] flex-1 flex-col gap-2.5 px-3.5 pt-4">
                   <span className={`text-sm font-medium ${featured ? "text-lime" : "text-sage"}`}>
                     {String(i + 1).padStart(2, "0")}
                   </span>
