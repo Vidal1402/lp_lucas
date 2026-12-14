@@ -64,10 +64,30 @@ export const services = [
 ];
 
 export const team = [
-  { name: "Rafael Moreira", role: "Sócio-diretor", image: "/images/team-1.jpg" },
-  { name: "Camila Duarte", role: "Diretora de estratégia", image: "/images/team-2.jpg" },
-  { name: "André Nogueira", role: "Consultor de operações", image: "/images/team-3.jpg" },
-  { name: "Juliana Prado", role: "Líder de transformação digital", image: "/images/team-4.jpg" },
+  {
+    name: "Rafael Moreira",
+    role: "Sócio-diretor",
+    image: "/images/team-1.jpg",
+    bio: "Rafael trabalha com lideranças para esclarecer a estratégia, alinhar prioridades e montar planos de crescimento sustentável.",
+  },
+  {
+    name: "Camila Duarte",
+    role: "Diretora de estratégia",
+    image: "/images/team-2.jpg",
+    bio: "Camila ajuda empresas a entender oportunidades de mercado e a transformar análises em decisões estratégicas focadas.",
+  },
+  {
+    name: "André Nogueira",
+    role: "Consultor de operações",
+    image: "/images/team-3.jpg",
+    bio: "André cuida de modelos operacionais, melhoria de processos e sistemas que ajudam os times a trabalhar melhor.",
+  },
+  {
+    name: "Juliana Prado",
+    role: "Líder de transformação digital",
+    image: "/images/team-4.jpg",
+    bio: "Juliana ajuda organizações a planejar a mudança digital com foco em resultado, adoção e entrega prática.",
+  },
 ];
 
 export const industries = [
@@ -432,5 +452,40 @@ export const processPage = {
     accent: "o seu projeto?",
     body: "Conte onde você está hoje. Desenhamos um próximo passo claro e indicamos o formato de trabalho certo.",
     button: { label: "Comece seu projeto", href: "/contato" },
+  },
+};
+
+export const teamPage = {
+  meta: {
+    title: "Equipe",
+    description: "Conheça os consultores da Vértice: estratégia, operações, pesquisa de mercado e transformação digital no mesmo time.",
+  },
+  hero: {
+    eyebrow: "Nossas pessoas",
+    title: "Visões diferentes,",
+    accent: "focadas no seu progresso.",
+    body: "Nosso time une visão estratégica, curiosidade analítica e um jeito prático de resolver desafios.",
+    cta: { label: "Trabalhe com o nosso time", href: "/contato" },
+    chip: "Estratégia. Operações. Digital.",
+    image: "/images/team-hero.jpg",
+    imageAlt: "Quatro colegas sorrindo em volta de um laptop em uma mesa de trabalho",
+  },
+  profiles: {
+    eyebrow: "Conheça a equipe",
+    title: "Pessoas atentas.",
+    accent: "Experiência prática.",
+    intro: "Cada consultor traz uma especialidade própria, e todo projeto aproveita a visão do time inteiro.",
+  },
+  values: {
+    eyebrow: "Como trabalhamos",
+    title: "Valores compartilhados,",
+    accent: "padrões consistentes.",
+    intro: "Seja quem for liderar o seu projeto, você pode esperar os mesmos princípios.",
+  },
+  cta: {
+    title: "Tem um desafio",
+    accent: "para o nosso time?",
+    body: "Conte no que você está trabalhando e indicamos o consultor e o formato certos para começar.",
+    button: { label: "Fale com a equipe", href: "/contato" },
   },
 };

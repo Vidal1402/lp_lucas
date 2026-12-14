@@ -2,12 +2,16 @@ import Image from "next/image";
 import { team } from "@/content/site";
 import { Reveal } from "@/components/ui/reveal";
 
-export function TeamGrid() {
+export function TeamGrid({ showBio = false }: { showBio?: boolean }) {
   return (
-    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+    <div className={`grid gap-4 sm:grid-cols-2 lg:grid-cols-4 ${showBio ? "auto-rows-fr" : ""}`}>
       {team.map((member, i) => (
-        <Reveal key={member.name} delay={0.05 * i}>
-          <article className="rounded-[26px] bg-white p-2.5 pb-[18px]">
+        <Reveal key={member.name} delay={0.05 * i} className={showBio ? "h-full" : ""}>
+          <article
+            className={`flex flex-col gap-[18px] rounded-[26px] bg-white p-2.5 pb-[18px] ${
+              showBio ? "h-full border border-line" : ""
+            }`}
+          >
             <div className="relative aspect-[268/340] overflow-hidden rounded-[18px]">
               <Image
                 src={member.image}
@@ -21,6 +25,7 @@ export function TeamGrid() {
                 <p className="text-[13px] text-forest">{member.role}</p>
               </div>
             </div>
+            {showBio && <p className="px-2 text-sm leading-[1.55] text-muted">{member.bio}</p>}
           </article>
         </Reveal>
       ))}
