@@ -10,7 +10,7 @@ export function HomeHero() {
   const { hero } = home;
   return (
     <section className="px-2 pt-2 md:px-4 md:pt-4">
-      <div className="grid gap-9 rounded-[28px] bg-cream px-[18px] pt-8 pb-[18px] md:rounded-[40px] md:p-14 lg:grid-cols-2 lg:items-center lg:gap-14 lg:pl-[72px]">
+      <div className="mx-auto grid max-w-[1440px] gap-9 rounded-[28px] bg-cream px-[18px] pt-8 pb-[18px] md:rounded-[40px] md:p-14 lg:grid-cols-2 lg:items-center lg:gap-14 lg:pl-[72px]">
         <Reveal className="flex flex-col items-start gap-[30px]">
           <span className="rounded-full bg-white px-3.5 py-2 whitespace-nowrap">
             <Eyebrow>{hero.eyebrow}</Eyebrow>
@@ -38,7 +38,7 @@ export function HomeHero() {
           </div>
         </Reveal>
 
-        <Reveal delay={0.1} className="relative aspect-[338/417] overflow-hidden rounded-[24px] sm:aspect-[604/580] md:rounded-[30px]">
+        <Reveal delay={0.1} className="relative aspect-[338/417] overflow-hidden rounded-[24px] sm:aspect-[604/580] md:rounded-[30px] lg:aspect-auto lg:h-[580px]">
           <Image
             src="/images/hero.jpg"
             alt="Consultores conversando em um escritório"
