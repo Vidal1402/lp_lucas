@@ -1,0 +1,209 @@
+export const brand = {
+  name: "VÉRTICE",
+  legalName: "Vértice Consultoria",
+  tagline: "Estratégia que faz a empresa avançar.",
+  description: "Ajudamos empresas ambiciosas a ganhar clareza, melhorar o desempenho e crescer de forma sustentável.",
+  email: "contato@vertice.exemplo",
+  phone: "+55 (11) 4000-2026",
+  phoneHref: "tel:+551140002026",
+  address: "Av. Paulista, 1500, 12º andar, São Paulo, SP 01310-200",
+  hours: "Segunda a sexta, 9h às 18h",
+};
+
+export const navLinks = [
+  { label: "Serviços", href: "/servicos" },
+  { label: "Por que a Vértice", href: "/sobre" },
+  { label: "Preços", href: "/precos" },
+  { label: "Nosso processo", href: "/processo" },
+  { label: "Equipe", href: "/equipe" },
+  { label: "Contato", href: "/contato" },
+];
+
+export const socialLinks = [
+  { label: "LinkedIn", href: "https://www.linkedin.com/" },
+  { label: "Instagram", href: "https://www.instagram.com/" },
+];
+
+export const services = [
+  {
+    slug: "estrategia",
+    title: "Estratégia de negócio",
+    summary: "Defina uma direção clara, encontre oportunidades de crescimento e alinhe a empresa ao que realmente importa.",
+    image: "/images/service-strategy.jpg",
+    imageAlt: "Reunião de estratégia em volta de uma mesa",
+  },
+  {
+    slug: "operacoes",
+    title: "Excelência operacional",
+    summary: "Melhore processos, reduza atritos e crie formas mais eficientes de as pessoas e os times trabalharem.",
+    image: "/images/service-operations.jpg",
+    imageAlt: "Equipe trabalhando com notebooks em um escritório",
+  },
+  {
+    slug: "mercado",
+    title: "Pesquisa e inteligência de mercado",
+    summary: "Entenda clientes, concorrentes e o mercado para decidir com mais segurança.",
+    image: "/images/service-research.jpg",
+    imageAlt: "Pessoa analisando gráficos impressos",
+  },
+  {
+    slug: "digital",
+    title: "Transformação digital",
+    summary: "Faça a tecnologia trabalhar a favor do negócio com planejamento, processos e adoção prática.",
+    image: "/images/service-digital.jpg",
+    imageAlt: "Mesa vista de cima com notebook e acessórios",
+  },
+];
+
+export const team = [
+  { name: "Rafael Moreira", role: "Sócio-diretor", image: "/images/team-1.jpg" },
+  { name: "Camila Duarte", role: "Diretora de estratégia", image: "/images/team-2.jpg" },
+  { name: "André Nogueira", role: "Consultor de operações", image: "/images/team-3.jpg" },
+  { name: "Juliana Prado", role: "Líder de transformação digital", image: "/images/team-4.jpg" },
+];
+
+export const industries = [
+  "Serviços profissionais",
+  "Varejo e consumo",
+  "Logística",
+  "Tecnologia",
+  "Saúde",
+  "Hotelaria",
+  "Indústria",
+  "Serviços financeiros",
+];
+
+export const serviceOptions = [
+  { value: "estrategia", label: "Estratégia de negócio" },
+  { value: "operacoes", label: "Operações" },
+  { value: "mercado", label: "Pesquisa de mercado" },
+  { value: "digital", label: "Transformação digital" },
+  { value: "consultoria-continua", label: "Consultoria contínua" },
+  { value: "outro", label: "Outro" },
+];
+
+export const home = {
+  hero: {
+    eyebrow: "Consultoria empresarial e de gestão",
+    title: "Fortaleça sua empresa.",
+    accent: "Avance com confiança.",
+    body: "A Vértice ajuda times ambiciosos a transformar desafios complexos em estratégias claras e práticas. De operações mais inteligentes ao crescimento sustentável, trazemos a visão e a direção para o seu próximo passo valer a pena.",
+    primary: { label: "Agendar consultoria", href: "/contato" },
+    secondary: { label: "Conheça os serviços", href: "/servicos" },
+    trust: "Experiência prática. Direção clara. Progresso mensurável.",
+    focusCard: { label: "Foco do trimestre", value: "4 prioridades" },
+    progressCard: { label: "Avanço do plano", value: "76%", caption: "Marcos em dia neste trimestre" },
+  },
+  trusted: {
+    title: "A escolha de quem está construindo o próximo passo",
+    body: "Trabalhamos lado a lado com fundadores, lideranças e empresas em crescimento para gerar progresso duradouro.",
+  },
+  why: {
+    eyebrow: "O diferencial Vértice",
+    title: "Mais do que conselhos.",
+    accent: "Parceria no progresso.",
+    intro: "A estratégia certa precisa ir além do papel. Conectamos a visão de longo prazo aos passos práticos que fazem o negócio avançar.",
+    badge: { value: "15+", label: "Anos de experiência somada" },
+    image: "/images/about.jpg",
+    imageAlt: "Equipe reunida em um escritório iluminado",
+    items: [
+      { title: "Estratégia feita para você", body: "Seu negócio tem objetivos, pessoas e desafios próprios. Montamos recomendações para a sua realidade, não um manual genérico." },
+      { title: "Direção clara e acionável", body: "Transformamos questões complexas em prioridades, roteiros práticos e decisões que o time consegue executar." },
+      { title: "Olhar experiente", body: "Uma visão de fora, raciocínio estruturado e orientação para a liderança enxergar riscos e oportunidades com clareza." },
+      { title: "Progresso que dá para medir", body: "Definimos resultados e marcos claros para você entender o que está mudando e onde focar em seguida." },
+    ],
+  },
+  services: {
+    eyebrow: "O que fazemos",
+    title: "A experiência certa para",
+    accent: "o próximo desafio do seu negócio.",
+    intro: "Seja para revisar a direção ou melhorar a forma de trabalhar, a Vértice traz estrutura e visão para o próximo passo.",
+    cta: { label: "Ver todos os serviços", href: "/servicos" },
+  },
+  testimonials: {
+    eyebrow: "O que dizem os clientes",
+    title: "Decisões melhores.",
+    accent: "Mais tração.",
+    intro: "A melhor medida do nosso trabalho é o progresso que nossos clientes conquistam.",
+    items: [
+      { quote: "“A Vértice nos ajudou a dar um passo atrás, focar nas prioridades certas e transformar planos em um roteiro que o time inteiro entendeu.”", name: "Marcelo Antunes", role: "Diretor-geral, Grupo Ponteira", image: "/images/client-1.jpg" },
+      { quote: "“O diagnóstico de operações trouxe três mudanças claras. Seis meses depois, o time gasta menos tempo em repasses e mais tempo com clientes.”", name: "Beatriz Lemos", role: "COO, Rota Sul Logística", image: "/images/client-2.jpg" },
+      { quote: "“Eles fizeram perguntas melhores do que as que fazíamos a nós mesmos. Saímos de cada sessão com decisões, responsáveis e um próximo passo.”", name: "Helena Vasques", role: "Fundadora, Lume & Co.", image: "/images/client-3.jpg" },
+    ],
+  },
+  expect: {
+    eyebrow: "O que esperar",
+    title: "Apoio cuidadoso,",
+    accent: "da primeira conversa ao plano final.",
+    intro: "Todo projeto segue os mesmos pilares: foco, clareza e resultados práticos que o seu time consegue assumir.",
+    items: [
+      { title: "Sessões de consultoria focadas", body: "Conversas estruturadas que vão direto às questões mais importantes do negócio." },
+      { title: "Recomendações sob medida", body: "Orientação pensada para seus objetivos, recursos e contexto de operação." },
+      { title: "Raciocínio baseado em dados", body: "Uma visão equilibrada entre evidências, experiência e contexto comercial." },
+      { title: "Plano de ação prático", body: "Próximos passos, responsáveis e marcos claros, não apenas uma apresentação." },
+      { title: "Entrega colaborativa", body: "Trabalhamos com o seu time para construir entendimento, alinhamento e ritmo." },
+      { title: "Acompanhamento contínuo", body: "Mantenha o foco enquanto as prioridades mudam e novos desafios surgem." },
+    ],
+  },
+  process: {
+    eyebrow: "Um caminho claro",
+    title: "Da primeira conversa",
+    accent: "ao progresso real.",
+    steps: [
+      { title: "Comece com uma conversa", body: "Conte onde você está, o que está travando e aonde quer chegar. Primeiro ouvimos, depois fazemos as perguntas certas." },
+      { title: "Desenhe a estratégia certa", body: "Avaliamos o cenário, identificamos as oportunidades de maior valor e montamos um plano prático para seus objetivos." },
+      { title: "Coloque o plano em ação", body: "Ajudamos o time a ir da decisão à entrega, revisar o progresso e ajustar a rota conforme o negócio evolui." },
+    ],
+    primary: { label: "Começar uma conversa", href: "/contato" },
+    secondary: { label: "Ver nosso processo", href: "/processo" },
+  },
+  impact: {
+    eyebrow: "O valor da clareza",
+    title: "O progresso começa",
+    accent: "pelo foco certo.",
+    intro: "Acreditamos que consultoria precisa gerar avanço visível. Veja a experiência por trás de cada projeto da Vértice.",
+    stats: [
+      { value: "15+", progress: 0.72, title: "Anos de experiência somada", body: "Em estratégia, operações, pesquisa e mudança digital." },
+      { value: "30+", progress: 0.72, title: "Workshops de estratégia realizados", body: "Sessões conduzidas com fundadores e lideranças." },
+      { value: "12", progress: 0.72, title: "Setores atendidos", body: "De serviços profissionais a varejo, logística e tecnologia." },
+      { value: "90%", progress: 0.8, title: "Satisfação dos clientes", body: "Com base na avaliação dos times ao fim de cada projeto." },
+    ],
+  },
+  team: {
+    eyebrow: "As pessoas por trás da visão",
+    title: "Pessoas atentas.",
+    accent: "Experiência prática.",
+    intro: "Conheça os consultores que trazem um novo olhar, raciocínio estruturado e compromisso em fazer o seu negócio avançar.",
+    cta: { label: "Conheça a equipe", href: "/equipe" },
+  },
+  faq: {
+    eyebrow: "FAQ",
+    title: "Perguntas,",
+    accent: "respondidas.",
+    intro: "Tudo o que você precisa saber antes de começar. Não encontrou o que procurava? Nosso time responde com prazer.",
+    image: "/images/faq.jpg",
+    imageAlt: "Consultores conversando em volta de uma mesa",
+    cta: { label: "Fale com a gente", href: "/contato" },
+    items: [
+      { q: "Com que tipo de empresa vocês trabalham?", a: "Atendemos startups, pequenas e médias empresas e times consolidados que estão lidando com crescimento, mudança ou desafios operacionais." },
+      { q: "Em quais setores vocês são especialistas?", a: "Nossa abordagem se adapta a diferentes setores. Começamos entendendo o mercado, o modelo de negócio e o contexto operacional antes de recomendar uma direção." },
+      { q: "Quanto tempo dura um projeto de consultoria?", a: "Depende do escopo. Uma sessão estratégica acontece em uma semana; um roteiro de crescimento costuma levar de 4 a 8 semanas." },
+      { q: "As recomendações serão feitas para o nosso negócio?", a: "Sim. Cada recomendação parte dos seus objetivos, recursos e restrições. Não trabalhamos com modelos prontos." },
+      { q: "Podemos trabalhar com a Vértice de forma contínua?", a: "Sim. Muitos clientes seguem com um acompanhamento mensal depois do primeiro projeto para manter o ritmo de execução." },
+      { q: "Como começamos?", a: "Envie uma mensagem pelo formulário. Respondemos em até um dia útil para agendar uma primeira conversa sem custo." },
+    ],
+  },
+  cta: {
+    title: "Pronto para dar",
+    accent: "o próximo passo?",
+    body: "Conte o que você quer alcançar. Vamos ajudar a identificar o primeiro passo certo.",
+    button: { label: "Vamos conversar", href: "/contato" },
+  },
+  contact: {
+    eyebrow: "Fale com a gente",
+    title: "Comece uma",
+    accent: "conversa.",
+    intro: "Conte um pouco sobre o seu negócio e seus objetivos. Lemos cada mensagem pessoalmente e respondemos em até um dia útil.",
+    formTitle: "Comece uma conversa",
+  },
+};
