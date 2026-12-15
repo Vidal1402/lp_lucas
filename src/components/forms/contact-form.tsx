@@ -19,7 +19,7 @@ export function ContactForm() {
     clearError();
   };
 
-  const card = "rounded-[28px] border border-line bg-white shadow-[0_24px_48px_-24px_rgb(15_31_24/0.18)]";
+  const card = "rounded-[28px] border border-line bg-white shadow-[0_24px_48px_-24px_rgb(34_39_43/0.18)]";
 
   if (status === "success") {
     return (
@@ -95,11 +95,11 @@ export function ContactForm() {
             setConsent(e.target.checked);
             clearError();
           }}
-          className="mt-px size-5 shrink-0 cursor-pointer rounded-md accent-forest"
+          className="mt-px size-5 shrink-0 cursor-pointer rounded-md accent-graphite"
         />
         <span>
           Li e concordo com a{" "}
-          <Link href="/privacidade" className="text-forest underline underline-offset-2 hover:text-forest-deep">
+          <Link href="/privacidade" className="text-graphite underline underline-offset-2 hover:text-graphite-deep">
             Política de Privacidade
           </Link>
           .

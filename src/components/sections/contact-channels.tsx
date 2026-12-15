@@ -17,13 +17,13 @@ export function ContactChannels({ withHours = false }: { withHours?: boolean }) 
     <ul className="flex flex-col gap-3">
       {items.map(({ icon: Icon, label, value, href }) => (
         <li key={label} className="flex items-center gap-4 rounded-[20px] border border-line bg-white p-[18px]">
-          <span className="flex size-[46px] shrink-0 items-center justify-center rounded-full bg-lime-soft text-forest">
+          <span className="flex size-[46px] shrink-0 items-center justify-center rounded-full bg-orange-soft text-graphite">
             <Icon className="size-5" />
           </span>
           <div className="min-w-0">
             <p className="text-sm text-muted">{label}</p>
             {href ? (
-              <a href={href} className="font-semibold [overflow-wrap:anywhere] text-ink hover:text-forest">
+              <a href={href} className="font-semibold [overflow-wrap:anywhere] text-ink hover:text-graphite">
                 {value}
               </a>
             ) : (

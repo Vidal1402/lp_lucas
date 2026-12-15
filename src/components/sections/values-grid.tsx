@@ -15,7 +15,7 @@ export function ValuesGrid({
   surface?: "white" | "cream";
 }) {
   const items = aboutPage.values.items;
-  const toneFor = (i: number) => (surface === "cream" ? "white" : i === 0 ? "forest" : "cream");
+  const toneFor = (i: number) => (surface === "cream" ? "white" : i === 0 ? "graphite" : "cream");
   return (
     <Section className={surface === "cream" ? "bg-cream" : ""}>
       <SectionHeader eyebrow={header.eyebrow} title={header.title} accent={header.accent} intro={header.intro} layout={layout} />

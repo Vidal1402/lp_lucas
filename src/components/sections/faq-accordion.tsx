@@ -42,7 +42,7 @@ export function FaqAccordion({ items, onCream = false }: { items: Item[]; onCrea
                 <span className="font-semibold text-ink">{item.q}</span>
                 <span
                   className={`flex size-8 shrink-0 items-center justify-center rounded-full transition-colors duration-300 ${
-                    isOpen ? "bg-forest text-white" : "bg-cream text-forest"
+                    isOpen ? "bg-graphite text-white" : "bg-cream text-graphite"
                   }`}
                 >
                   {isOpen ? <Minus className="size-4" /> : <Plus className="size-4" />}

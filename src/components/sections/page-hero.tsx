@@ -37,8 +37,8 @@ export function PageHero({
 
         <Reveal delay={0.1} className="relative aspect-[4/3] overflow-hidden rounded-[22px] md:rounded-[28px] lg:aspect-auto lg:h-[500px]">
           <Image src={image} alt={imageAlt} fill priority sizes="(min-width: 1024px) 646px, 100vw" className="object-cover" />
-          <div className="absolute bottom-3.5 left-3.5 flex items-center gap-3 rounded-full bg-white/95 py-3 pr-[18px] pl-3 shadow-[0_10px_30px_-10px_rgb(15_31_24/0.3)] md:bottom-5 md:left-5">
-            <span className="flex size-8 items-center justify-center rounded-full bg-forest text-lime">
+          <div className="absolute bottom-3.5 left-3.5 flex items-center gap-3 rounded-full bg-white/95 py-3 pr-[18px] pl-3 shadow-[0_10px_30px_-10px_rgb(34_39_43/0.3)] md:bottom-5 md:left-5">
+            <span className="flex size-8 items-center justify-center rounded-full bg-graphite text-orange">
               <Sparkle className="size-3.5" />
             </span>
             <span className="text-sm font-medium text-ink">{chip}</span>

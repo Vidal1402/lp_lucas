@@ -47,7 +47,7 @@ export function HomeHero() {
             sizes="(min-width: 1024px) 604px, 100vw"
             className="object-cover"
           />
-          <div className="absolute top-3.5 left-3.5 flex w-[170px] flex-col gap-3 rounded-[20px] bg-forest p-3.5 shadow-float sm:top-6 sm:left-6 sm:w-[200px] sm:gap-3.5 sm:p-[18px]">
+          <div className="absolute top-3.5 left-3.5 flex w-[170px] flex-col gap-3 rounded-[20px] bg-graphite p-3.5 shadow-float sm:top-6 sm:left-6 sm:w-[200px] sm:gap-3.5 sm:p-[18px]">
             <p className="text-sm text-white/65">{hero.focusCard.label}</p>
             <p className="text-h4 text-white">{hero.focusCard.value}</p>
             <div className="flex h-11 items-end gap-1.5">
@@ -55,7 +55,7 @@ export function HomeHero() {
                 <span
                   key={h}
                   style={{ height: h }}
-                  className={`w-7 rounded-[5px] ${i === bars.length - 1 ? "bg-lime" : "bg-lime/45"}`}
+                  className={`w-7 rounded-[5px] ${i === bars.length - 1 ? "bg-orange" : "bg-white/20"}`}
                 />
               ))}
             </div>
@@ -64,9 +64,9 @@ export function HomeHero() {
             <p className="text-sm text-muted">{hero.progressCard.label}</p>
             <p className="text-h3">{hero.progressCard.value}</p>
             <div className="h-1.5 rounded-full bg-cream-strong">
-              <div className="h-full w-[76%] rounded-full bg-forest" />
+              <div className="h-full w-[76%] rounded-full bg-graphite" />
             </div>
-            <p className="text-sm leading-[1.55] text-forest">{hero.progressCard.caption}</p>
+            <p className="text-sm leading-[1.55] text-graphite">{hero.progressCard.caption}</p>
           </div>
         </Reveal>
       </div>

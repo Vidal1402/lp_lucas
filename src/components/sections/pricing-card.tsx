@@ -9,16 +9,16 @@ const tones = {
     muted: "text-muted",
     price: "bg-cream text-ink",
     feature: "text-ink",
-    check: "text-forest",
+    check: "text-graphite",
     button: "secondary",
   },
   featured: {
-    card: "border-forest bg-forest",
+    card: "border-graphite bg-graphite",
     title: "text-white",
     muted: "text-white/65",
     price: "bg-white/[0.08] text-white",
     feature: "text-white",
-    check: "text-lime",
+    check: "text-orange",
     button: "accent",
   },
 } as const;
@@ -31,7 +31,7 @@ export function PricingCard({ plan, featured = false }: { plan: Plan; featured?:
         <div className="flex items-center justify-between gap-2.5">
           <h3 className={`text-h4 ${t.title}`}>{plan.name}</h3>
           {plan.badge && (
-            <span className="shrink-0 rounded-full bg-lime px-3 py-1.5 text-sm font-medium text-forest-deep">{plan.badge}</span>
+            <span className="shrink-0 rounded-full bg-orange px-3 py-1.5 text-sm font-medium text-graphite-deep">{plan.badge}</span>
           )}
         </div>
         <p className={`text-sm leading-[1.55] ${t.muted}`}>{plan.description}</p>

@@ -16,10 +16,10 @@ export function Testimonials() {
             <Reveal key={item.name} delay={0.05 * i}>
               <figure
                 className={`flex flex-col gap-9 rounded-[28px] p-8 lg:p-10 ${
-                  featured ? "bg-forest" : "border border-line bg-white"
+                  featured ? "bg-graphite" : "border border-line bg-white"
                 }`}
               >
-                <QuoteMark className={`size-10 ${featured ? "text-lime" : "text-forest"}`} />
+                <QuoteMark className={`size-10 ${featured ? "text-orange" : "text-graphite"}`} />
                 <blockquote className={featured ? "text-h4 text-white" : "text-h3 text-ink"}>{item.quote}</blockquote>
                 <figcaption
                   className={`flex items-center gap-3.5 border-t pt-6 ${featured ? "border-white/15" : "border-line"}`}
@@ -29,7 +29,7 @@ export function Testimonials() {
                     alt=""
                     width={48}
                     height={48}
-                    className={`size-12 rounded-full object-cover ring-2 ${featured ? "ring-lime" : "ring-line"}`}
+                    className={`size-12 rounded-full object-cover ring-2 ${featured ? "ring-orange" : "ring-line"}`}
                   />
                   <div>
                     <p className={`font-display text-lg font-semibold ${featured ? "text-white" : "text-ink"}`}>{item.name}</p>

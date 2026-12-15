@@ -26,8 +26,8 @@ export function Navbar() {
               key={link.href}
               href={link.href}
               aria-current={isActive(link.href) ? "page" : undefined}
-              className={`text-sm font-medium transition-colors hover:text-forest ${
-                isActive(link.href) ? "text-forest" : "text-ink"
+              className={`text-sm font-medium transition-colors hover:text-graphite ${
+                isActive(link.href) ? "text-graphite" : "text-ink"
               }`}
             >
               {link.label}
@@ -80,7 +80,7 @@ export function Navbar() {
                       href={link.href}
                       aria-current={active ? "page" : undefined}
                       onClick={() => setOpen(false)}
-                      className={`block py-2.5 text-[15px] font-medium ${active ? "text-forest" : "text-muted"}`}
+                      className={`block py-2.5 text-[15px] font-medium ${active ? "text-graphite" : "text-muted"}`}
                     >
                       {link.label}
                     </Link>

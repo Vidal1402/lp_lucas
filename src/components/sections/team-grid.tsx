@@ -22,7 +22,7 @@ export function TeamGrid({ showBio = false }: { showBio?: boolean }) {
               />
               <div className="absolute inset-x-2.5 bottom-2.5 rounded-[14px] bg-white/85 px-3 py-2.5 backdrop-blur-md">
                 <h3 className="font-display text-lg font-semibold text-ink">{member.name}</h3>
-                <p className="text-[13px] text-forest">{member.role}</p>
+                <p className="text-[13px] text-graphite">{member.role}</p>
               </div>
             </div>
             {showBio && <p className="px-2 text-sm leading-[1.55] text-muted">{member.bio}</p>}

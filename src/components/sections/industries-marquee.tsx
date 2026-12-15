@@ -15,8 +15,8 @@ export function IndustriesMarquee() {
           <ul className="animate-marquee flex w-max items-center gap-10">
             {loop.map((name, i) => (
               <li key={i} aria-hidden={i >= industries.length} className="flex items-center gap-10">
-                <span className="text-h4 whitespace-nowrap text-sage">{name}</span>
-                <Sparkle className="size-3.5 text-forest" />
+                <span className="text-h4 whitespace-nowrap text-mist">{name}</span>
+                <Sparkle className="size-3.5 text-graphite" />
               </li>
             ))}
           </ul>

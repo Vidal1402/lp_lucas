@@ -1,10 +1,10 @@
 import Link from "next/link";
 
 const variants = {
-  primary: { button: "bg-forest text-white hover:bg-forest-deep", dot: "bg-lime" },
-  secondary: { button: "bg-white text-ink border border-line hover:border-sage", dot: "bg-forest" },
-  accent: { button: "bg-lime text-ink hover:bg-[#c8e85a]", dot: "bg-forest" },
-  dark: { button: "bg-forest-deep text-white hover:bg-[#0d3226]", dot: "bg-lime" },
+  primary: { button: "bg-graphite text-white hover:bg-graphite-deep", dot: "bg-orange" },
+  secondary: { button: "bg-white text-ink border border-line hover:border-mist", dot: "bg-graphite" },
+  accent: { button: "bg-orange text-ink hover:bg-[#d06c28]", dot: "bg-graphite" },
+  dark: { button: "bg-slate text-white hover:bg-[#4d565b]", dot: "bg-orange" },
 };
 
 export type PillVariant = keyof typeof variants;

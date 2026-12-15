@@ -13,10 +13,10 @@ export default function NotFound() {
       <div className="mx-auto flex max-w-[1200px] flex-col items-center gap-8 text-center">
         <DirectionGraphic />
         <Reveal className="flex flex-col items-center gap-8">
-          <span className="text-eyebrow rounded-full bg-cream px-3.5 py-2 text-forest">{badge}</span>
+          <span className="text-eyebrow rounded-full bg-cream px-3.5 py-2 text-graphite">{badge}</span>
           <h1 className="text-h1 max-w-[760px]">
             <span className="block text-ink">{title}</span>
-            <span className="block text-sage">{accent}</span>
+            <span className="block text-mist">{accent}</span>
           </h1>
           <p className="text-lead max-w-[520px] text-muted">{intro}</p>
           <div className="flex flex-col items-center gap-3">

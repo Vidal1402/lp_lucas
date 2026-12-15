@@ -17,7 +17,7 @@ export function PricingPlans() {
         ))}
       </div>
       <Reveal className="mx-auto flex max-w-[820px] gap-3.5 rounded-[20px] bg-cream px-6 py-5">
-        <CircleCheck className="mt-0.5 size-[22px] shrink-0 text-forest" strokeWidth={1.6} aria-hidden="true" />
+        <CircleCheck className="mt-0.5 size-[22px] shrink-0 text-graphite" strokeWidth={1.6} aria-hidden="true" />
         <p className="leading-[1.6] text-ink">{p.note}</p>
       </Reveal>
     </Section>

@@ -18,11 +18,11 @@ export function ServicesOverview() {
               <Link
                 href={`/servicos#${service.slug}`}
                 className={`group flex h-full flex-col gap-6 rounded-3xl p-3 transition-transform duration-300 hover:-translate-y-1 ${
-                  featured ? "bg-forest" : "border border-line bg-white"
+                  featured ? "bg-graphite" : "border border-line bg-white"
                 }`}
               >
                 <div className="flex min-h-[190px] flex-1 flex-col gap-2.5 px-3.5 pt-4">
-                  <span className={`text-sm font-medium ${featured ? "text-lime" : "text-sage"}`}>
+                  <span className={`text-sm font-medium ${featured ? "text-orange" : "text-mist"}`}>
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <h3 className={`text-h4 ${featured ? "text-white" : "text-ink"}`}>{service.title}</h3>

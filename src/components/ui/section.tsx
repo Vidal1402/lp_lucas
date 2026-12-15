@@ -22,8 +22,8 @@ export function Section({
 
 export function Eyebrow({ children, tone = "light", centered = false }: { children: ReactNode; tone?: Tone; centered?: boolean }) {
   return (
-    <p className={`text-eyebrow flex items-center gap-2 ${tone === "dark" ? "text-lime" : "text-forest"} ${centered ? "justify-center" : ""}`}>
-      <Sparkle className="size-3" />
+    <p className={`text-eyebrow flex items-center gap-2 ${tone === "dark" ? "text-orange" : "text-graphite"} ${centered ? "justify-center" : ""}`}>
+      <Sparkle className="size-3 text-orange" />
       {children}
     </p>
   );
@@ -38,12 +38,12 @@ export function TwoToneTitle({
 }: {
   title: string;
   accent: string;
-  tone?: Tone | "lime";
+  tone?: Tone | "orange";
   as?: "h1" | "h2";
   className?: string;
 }) {
   const main = tone === "light" ? "text-ink" : "text-white";
-  const second = tone === "light" ? "text-sage" : tone === "lime" ? "text-lime" : "text-white/50";
+  const second = tone === "light" ? "text-mist" : tone === "orange" ? "text-orange" : "text-white/50";
   return (
     <Tag className={className}>
       <span className={`block ${main}`}>{title}</span>
@@ -102,11 +102,11 @@ export function SectionHeader({
   );
 }
 
-export function NumberBadge({ n, tone = "light" }: { n: number; tone?: "light" | "lime" }) {
+export function NumberBadge({ n, tone = "light" }: { n: number; tone?: "light" | "orange" }) {
   return (
     <span
       className={`inline-flex h-7 items-center rounded-full px-3 text-sm font-medium ${
-        tone === "lime" ? "bg-lime text-forest-deep" : "bg-lime-soft text-forest"
+        tone === "orange" ? "bg-orange text-graphite-deep" : "bg-orange-soft text-graphite"
       }`}
     >
       {String(n).padStart(2, "0")}
@@ -115,9 +115,9 @@ export function NumberBadge({ n, tone = "light" }: { n: number; tone?: "light" |
 }
 
 const bubbleTones = {
-  cream: "bg-cream text-forest",
-  white: "bg-white text-forest",
-  glass: "bg-white/10 text-lime",
+  cream: "bg-cream text-graphite",
+  white: "bg-white text-graphite",
+  glass: "bg-white/10 text-orange",
 };
 
 export function SparkleBubble({ tone = "cream" }: { tone?: keyof typeof bubbleTones }) {

@@ -3,7 +3,7 @@ import { NumberBadge, SparkleBubble } from "@/components/ui/section";
 const tones = {
   white: { card: "border-line bg-white", title: "text-ink", body: "text-muted", badge: "light", bubble: "cream" },
   cream: { card: "border-line bg-cream", title: "text-ink", body: "text-muted", badge: "light", bubble: "white" },
-  forest: { card: "border-forest bg-forest", title: "text-white", body: "text-white/65", badge: "lime", bubble: "glass" },
+  graphite: { card: "border-graphite bg-graphite", title: "text-white", body: "text-white/65", badge: "orange", bubble: "glass" },
 } as const;
 
 export function FeatureCard({

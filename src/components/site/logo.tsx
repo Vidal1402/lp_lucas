@@ -7,7 +7,7 @@ export function Logo({ tone = "dark" }: { tone?: "dark" | "light" }) {
     <Link href="/" aria-label={`${brand.legalName}, página inicial`} className="flex items-center gap-2.5">
       <span
         className={`flex size-[34px] items-center justify-center rounded-[11px] ${
-          tone === "dark" ? "bg-forest text-lime" : "bg-lime text-forest"
+          tone === "dark" ? "bg-graphite text-orange" : "bg-orange text-graphite"
         }`}
       >
         <VertexMark className="size-[18px]" />

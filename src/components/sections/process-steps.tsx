@@ -22,16 +22,16 @@ export function ProcessSteps({
   secondary?: { label: string; href: string };
 }) {
   return (
-    <Section className="bg-forest">
+    <Section className="bg-graphite">
       <SectionHeader layout="left" tone="dark" eyebrow={eyebrow} title={title} accent={accent} intro={intro} />
       <div className="grid gap-4 lg:grid-cols-3">
         {steps.map((step, i) => (
           <Reveal key={step.title} delay={0.05 * i} className="h-full">
             <article className="flex h-full flex-col gap-7 rounded-3xl bg-white p-8">
               <div className="flex items-center gap-3.5">
-                <span className="text-h2 text-forest">{String(i + 1).padStart(2, "0")}</span>
+                <span className="text-h2 text-graphite">{String(i + 1).padStart(2, "0")}</span>
                 <span className="h-px flex-1 bg-cream-strong" />
-                <span className="size-2.5 rounded-full bg-lime ring-2 ring-forest/60" />
+                <span className="size-2.5 rounded-full bg-orange ring-2 ring-graphite/60" />
               </div>
               <div className="flex flex-col gap-2.5">
                 <h3 className="text-h4 text-ink">{step.title}</h3>

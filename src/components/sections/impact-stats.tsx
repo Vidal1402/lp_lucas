@@ -17,7 +17,7 @@ export function ImpactStats({ header = home.impact, className }: { header?: Head
                 {stat.value}
               </p>
               <div className="h-1.5 rounded-full bg-cream-strong">
-                <div className="h-full rounded-full bg-forest" style={{ width: `${stat.progress * 100}%` }} />
+                <div className="h-full rounded-full bg-graphite" style={{ width: `${stat.progress * 100}%` }} />
               </div>
               <div className="flex flex-col gap-1.5">
                 <h3 className="font-semibold text-ink">{stat.title}</h3>

@@ -6,7 +6,7 @@ import { Logo } from "./logo";
 function Column({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <div className="flex flex-col gap-3.5">
-      <p className="text-eyebrow text-lime">{title}</p>
+      <p className="text-eyebrow text-orange">{title}</p>
       <ul className="flex flex-col gap-3.5 text-sm leading-[1.55] text-white/65">{children}</ul>
     </div>
   );
@@ -14,7 +14,7 @@ function Column({ title, children }: { title: string; children: React.ReactNode 
 
 export function Footer() {
   return (
-    <footer className="overflow-hidden bg-navy px-5 pt-[88px] pb-8 md:px-10">
+    <footer className="overflow-hidden bg-graphite px-5 pt-[88px] pb-8 md:px-10">
       <div className="mx-auto flex max-w-[1200px] flex-col gap-14">
         <div className="flex flex-col gap-12 lg:flex-row lg:justify-between">
           <div className="flex max-w-[400px] flex-col items-start gap-[22px]">
@@ -56,7 +56,7 @@ export function Footer() {
 
         <p
           aria-hidden="true"
-          className="font-display text-center text-[clamp(72px,17vw,220px)] leading-[0.9] font-semibold tracking-[-0.04em] text-navy-word select-none"
+          className="font-display text-center text-[clamp(72px,17vw,220px)] leading-[0.9] font-semibold tracking-[-0.04em] text-slate select-none"
         >
           {brand.name}
         </p>
