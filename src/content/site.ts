@@ -533,3 +533,16 @@ export const contactPage = {
     line2: "São Paulo, SP 01310-200",
   },
 };
+
+export const notFoundPage = {
+  meta: {
+    title: "Página não encontrada",
+    description: "O endereço que você procura pode ter mudado ou não existir mais.",
+  },
+  badge: "Erro 404",
+  title: "Parece que esta página",
+  accent: "resolveu seguir outra direção.",
+  intro: "O endereço que você procura pode ter mudado ou não existir mais. Vamos te ajudar a voltar ao caminho.",
+  primary: { label: "Voltar ao início", href: "/" },
+  secondary: { label: "Fale conosco", href: "/contato" },
+};
