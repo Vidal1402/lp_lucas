@@ -27,7 +27,7 @@ export function HomeHero() {
                 <Image
                   key={member.name}
                   src={member.image}
-                  alt=""
+                  alt={`${member.name}, ${member.role}`}
                   width={38}
                   height={38}
                   className="size-[38px] rounded-full border-2 border-white object-cover"

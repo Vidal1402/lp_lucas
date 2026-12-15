@@ -1,10 +1,15 @@
 import type { Metadata } from "next";
 import { notFoundPage } from "@/content/site";
+import { buildPageMetadata } from "@/lib/seo";
 import { PillButton } from "@/components/ui/pill-button";
 import { Reveal } from "@/components/ui/reveal";
 import { DirectionGraphic } from "@/components/sections/direction-graphic";
 
-export const metadata: Metadata = notFoundPage.meta;
+export const metadata: Metadata = buildPageMetadata({
+  ...notFoundPage.meta,
+  path: "/nao-encontrada",
+  noIndex: true,
+});
 
 export default function NotFound() {
   const { badge, title, accent, intro, primary, secondary } = notFoundPage;

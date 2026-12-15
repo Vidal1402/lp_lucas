@@ -3,10 +3,10 @@ export const brand = {
   legalName: "Vértice Consultoria",
   tagline: "Estratégia que faz a empresa avançar.",
   description: "Ajudamos empresas ambiciosas a ganhar clareza, melhorar o desempenho e crescer de forma sustentável.",
-  email: "contato@vertice.exemplo",
-  phone: "+55 (11) 4000-2026",
-  phoneHref: "tel:+551140002026",
-  address: "Av. Paulista, 1500, 12º andar, São Paulo, SP 01310-200",
+  email: "dev.united.vidal@gmail.com",
+  phone: "+55 (21) 97083-3843",
+  phoneHref: "tel:+5521970833843",
+  address: "Rua Visconde de Pirajá, 550, sala 802, Ipanema, Rio de Janeiro, RJ 22410-003",
   hours: "Segunda a sexta, 9h às 18h",
 };
 
@@ -117,7 +117,7 @@ export const home = {
     accent: "Avance com confiança.",
     body: "A Vértice ajuda times ambiciosos a transformar desafios complexos em estratégias claras e práticas. De operações mais inteligentes ao crescimento sustentável, trazemos a visão e a direção para o seu próximo passo valer a pena.",
     primary: { label: "Agendar consultoria", href: "/contato" },
-    secondary: { label: "Conheça os serviços", href: "/servicos" },
+    secondary: { label: "Entenda como funciona", href: "/processo" },
     trust: "Experiência prática. Direção clara. Progresso mensurável.",
     focusCard: { label: "Foco do trimestre", value: "4 prioridades" },
     progressCard: { label: "Avanço do plano", value: "76%", caption: "Marcos em dia neste trimestre" },
@@ -183,7 +183,7 @@ export const home = {
       { title: "Coloque o plano em ação", body: "Ajudamos o time a ir da decisão à entrega, revisar o progresso e ajustar a rota conforme o negócio evolui." },
     ],
     primary: { label: "Começar uma conversa", href: "/contato" },
-    secondary: { label: "Ver nosso processo", href: "/processo" },
+    secondary: { label: "Conheça o processo", href: "/processo" },
   },
   impact: {
     eyebrow: "O valor da clareza",
@@ -238,8 +238,9 @@ export const home = {
 
 export const servicesPage = {
   meta: {
-    title: "Serviços de consultoria",
-    description: "Estratégia, operações, pesquisa de mercado e transformação digital: quatro frentes da Vértice para transformar desafios em ação.",
+    title: "Serviços de consultoria empresarial",
+    description:
+      "Estratégia, operações, pesquisa de mercado e transformação digital. Veja como a Vértice transforma desafios de negócio em planos práticos.",
   },
   hero: {
     eyebrow: "Nossos serviços",
@@ -267,8 +268,9 @@ export const servicesPage = {
 
 export const aboutPage = {
   meta: {
-    title: "Sobre a Vértice",
-    description: "Conheça a missão, a abordagem e os valores da Vértice, consultoria que transforma desafios complexos em prioridades claras.",
+    title: "Sobre a consultoria Vértice",
+    description:
+      "Missão, abordagem e valores da Vértice: consultoria empresarial que transforma desafios complexos em prioridades claras e ação.",
   },
   hero: {
     eyebrow: "Sobre a Vértice",
@@ -332,8 +334,9 @@ export type Plan = {
 
 export const pricingPage = {
   meta: {
-    title: "Preços e formatos",
-    description: "Sessão estratégica, rota de avanço ou acompanhamento contínuo: conheça os formatos de trabalho da Vértice e os valores iniciais.",
+    title: "Preços de consultoria e formatos",
+    description:
+      "Sessão estratégica, rota de avanço ou acompanhamento contínuo. Valores iniciais e formatos de consultoria da Vértice, com proposta escrita.",
   },
   hero: {
     eyebrow: "Formatos de trabalho",
@@ -410,8 +413,9 @@ export const pricingPage = {
 
 export const processPage = {
   meta: {
-    title: "Nosso processo",
-    description: "Descobrir, definir e entregar: veja como a Vértice conduz cada projeto e os compromissos que assumimos com cada cliente.",
+    title: "Processo de consultoria",
+    description:
+      "Descobrir, definir e entregar: como a Vértice conduz projetos de consultoria e os compromissos com cada cliente.",
   },
   hero: {
     eyebrow: "Nosso processo",
@@ -457,8 +461,9 @@ export const processPage = {
 
 export const teamPage = {
   meta: {
-    title: "Equipe",
-    description: "Conheça os consultores da Vértice: estratégia, operações, pesquisa de mercado e transformação digital no mesmo time.",
+    title: "Equipe de consultores",
+    description:
+      "Conheça os consultores da Vértice em estratégia, operações, pesquisa de mercado e transformação digital.",
   },
   hero: {
     eyebrow: "Nossas pessoas",
@@ -500,8 +505,9 @@ export const budgetOptions = [
 
 export const contactPage = {
   meta: {
-    title: "Contato",
-    description: "Fale com a Vértice por formulário, e-mail ou telefone. Respondemos em até um dia útil.",
+    title: "Contato — agende uma consultoria",
+    description:
+      "Fale com a Vértice por formulário, e-mail ou telefone. Analise seu desafio e agende uma conversa. Resposta em até um dia útil.",
   },
   hero: {
     eyebrow: "Fale com a gente",
@@ -529,8 +535,8 @@ export const contactPage = {
     cta: { label: "Agendar uma reunião", href: "#formulario" },
     image: "/images/office.jpg",
     imageAlt: "Sala de reuniões com mesa redonda e vista para a cidade",
-    line1: "Av. Paulista, 1500, 12º andar",
-    line2: "São Paulo, SP 01310-200",
+    line1: "Rua Visconde de Pirajá, 550, sala 802",
+    line2: "Ipanema, Rio de Janeiro, RJ 22410-003",
   },
 };
 

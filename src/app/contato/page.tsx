@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/seo";
+import { BreadcrumbJsonLd } from "@/components/seo/json-ld";
 import { contactPage } from "@/content/site";
 import { Eyebrow, Section, TwoToneTitle } from "@/components/ui/section";
 import { Reveal } from "@/components/ui/reveal";
@@ -7,12 +9,22 @@ import { ContactChannels } from "@/components/sections/contact-channels";
 import { ContactForm } from "@/components/forms/contact-form";
 import { OfficeLocation } from "@/components/sections/office-location";
 
-export const metadata: Metadata = contactPage.meta;
+export const metadata: Metadata = buildPageMetadata({
+  ...contactPage.meta,
+  path: "/contato",
+  image: "/images/contact-hero.jpg",
+});
 
 export default function ContatoPage() {
   const { hero, details } = contactPage;
   return (
     <>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Início", path: "/" },
+          { name: "Contato", path: "/contato" },
+        ]}
+      />
       <PageHero {...hero} />
       <Section>
         <div className="grid gap-12 lg:grid-cols-[420px_1fr] lg:gap-14">

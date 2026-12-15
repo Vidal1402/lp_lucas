@@ -1,7 +1,6 @@
 "use client";
 
 import { useId, useState } from "react";
-import { AnimatePresence, motion } from "motion/react";
 import { Minus, Plus } from "lucide-react";
 
 type Item = { q: string; a: string };
@@ -49,21 +48,18 @@ export function FaqAccordion({ items, onCream = false }: { items: Item[]; onCrea
                 </span>
               </button>
             </h3>
-            <AnimatePresence initial={false}>
-              {isOpen && (
-                <motion.div
-                  id={panelId}
-                  role="region"
-                  initial={{ height: 0, opacity: 0 }}
-                  animate={{ height: "auto", opacity: 1 }}
-                  exit={{ height: 0, opacity: 0 }}
-                  transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-                  className="overflow-hidden"
-                >
-                  <p className="px-6 pb-[22px] text-[15px] leading-[1.6] text-muted">{item.a}</p>
-                </motion.div>
-              )}
-            </AnimatePresence>
+            {/* Sempre no HTML para rastreamento; colapsa só visualmente */}
+            <div
+              id={panelId}
+              role="region"
+              className={`grid transition-[grid-template-rows] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+                isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"
+              }`}
+            >
+              <div className="overflow-hidden">
+                <p className="px-6 pb-[22px] text-[15px] leading-[1.6] text-muted">{item.a}</p>
+              </div>
+            </div>
           </li>
         );
       })}

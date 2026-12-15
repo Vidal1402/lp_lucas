@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/seo";
+import { BreadcrumbJsonLd } from "@/components/seo/json-ld";
 import { aboutPage, home } from "@/content/site";
 import { Section, SectionHeader } from "@/components/ui/section";
 import { Reveal } from "@/components/ui/reveal";
@@ -9,13 +11,23 @@ import { ValuesGrid } from "@/components/sections/values-grid";
 import { ImpactStats } from "@/components/sections/impact-stats";
 import { CtaBanner } from "@/components/sections/cta-banner";
 
-export const metadata: Metadata = aboutPage.meta;
+export const metadata: Metadata = buildPageMetadata({
+  ...aboutPage.meta,
+  path: "/sobre",
+  image: "/images/sobre-hero.jpg",
+});
 
 export default function SobrePage() {
   const { hero, impact, cta } = aboutPage;
   const why = home.why;
   return (
     <>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Início", path: "/" },
+          { name: "Sobre", path: "/sobre" },
+        ]}
+      />
       <PageHero {...hero} />
       <MissionApproach />
       <Section className="bg-cream">
