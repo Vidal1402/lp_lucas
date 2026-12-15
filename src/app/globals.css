@@ -6,20 +6,20 @@
 }
 
 @theme {
-  --color-graphite: #22272b;
-  --color-graphite-deep: #181c1f;
-  --color-slate: #41494d;
-  --color-mist: #868d91;
-  --color-orange: #e47c35;
-  --color-orange-soft: #f9e6d8;
-  --color-cream: #f5f4ef;
-  --color-cream-strong: #dad9d3;
-  --color-line: #e3e2dc;
-  --color-ink: #22272b;
-  --color-muted: #41494d;
+  --color-graphite: #384959;
+  --color-graphite-deep: #2a3744;
+  --color-slate: #526d84;
+  --color-mist: #6a89a7;
+  --color-orange: #88bdf2;
+  --color-orange-soft: #bdddfc;
+  --color-cream: #f0f6fc;
+  --color-cream-strong: #bdddfc;
+  --color-line: #d6e4f2;
+  --color-ink: #384959;
+  --color-muted: #526d84;
   --color-danger: #b42318;
 
-  --shadow-float: 0 12px 24px -10px rgb(34 39 43 / 0.35);
+  --shadow-float: 0 12px 24px -10px rgb(56 73 89 / 0.35);
 }
 
 @layer base {

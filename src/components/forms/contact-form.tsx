@@ -19,7 +19,7 @@ export function ContactForm() {
     clearError();
   };
 
-  const card = "rounded-[28px] border border-line bg-white shadow-[0_24px_48px_-24px_rgb(34_39_43/0.18)]";
+  const card = "rounded-[28px] border border-line bg-white shadow-[0_24px_48px_-24px_rgb(56_73_89/0.18)]";
 
   if (status === "success") {
     return (

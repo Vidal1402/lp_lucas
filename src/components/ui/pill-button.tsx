@@ -3,8 +3,8 @@ import Link from "next/link";
 const variants = {
   primary: { button: "bg-graphite text-white hover:bg-graphite-deep", dot: "bg-orange" },
   secondary: { button: "bg-white text-ink border border-line hover:border-mist", dot: "bg-graphite" },
-  accent: { button: "bg-orange text-ink hover:bg-[#d06c28]", dot: "bg-graphite" },
-  dark: { button: "bg-slate text-white hover:bg-[#4d565b]", dot: "bg-orange" },
+  accent: { button: "bg-orange text-ink hover:bg-[#6ba8e8]", dot: "bg-graphite" },
+  dark: { button: "bg-slate text-white hover:bg-[#5f7a92]", dot: "bg-orange" },
 };
 
 export type PillVariant = keyof typeof variants;
