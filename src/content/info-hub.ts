@@ -1,34 +1,34 @@
-/** Conteúdo educativo da LP — só o que a Vértice já comunica nas páginas públicas. */
+/** Conteúdo educativo sobre contestação de multas — linguagem cuidadosa, sem garantia de resultado. */
 export const infoHub = {
   eyebrow: "Central de informações",
-  title: "Guia rápido da",
-  accent: "consultoria Vértice",
+  title: "Guia de recursos",
+  accent: "de multas de trânsito",
   intro:
-    "Respostas objetivas sobre serviços, processo e formatos de trabalho, com base no que está publicado neste site.",
+    "Orientações gerais para motoristas. Prazos e regras podem variar conforme o órgão autuador — confira sempre a sua notificação.",
   topics: [
     {
-      title: "O que a Vértice faz",
-      body: "A Vértice é uma consultoria empresarial e de gestão. Atua em estratégia de negócio, excelência operacional, pesquisa e inteligência de mercado e transformação digital, sempre com recomendações feitas para o contexto da sua empresa.",
+      title: "Como recorrer de uma multa",
+      body: "Em linhas gerais, o processo administrativo permite apresentar defesa ou recurso dentro dos prazos indicados na notificação. A Luca ajuda a analisar a multa e a preparar o texto do recurso para você revisar antes de protocolar no órgão competente.",
     },
     {
-      title: "Como começa um projeto",
-      body: "O caminho descrito neste site é: conversa inicial para entender onde você está e o que está travando; desenho da estratégia e das prioridades; e apoio para colocar o plano em ação, revisar o progresso e ajustar a rota.",
+      title: "O que é defesa prévia",
+      body: "A defesa prévia é a oportunidade, quando prevista, de se manifestar antes da confirmação definitiva da autuação. Nem todo caso segue o mesmo rito; o documento que você recebeu costuma indicar se há essa etapa e qual o prazo.",
     },
     {
-      title: "Formatos de trabalho e valores iniciais",
-      body: "Há três pontos de partida publicados: Sessão Estratégica (R$ 1.490 por sessão), Rota de Avanço (R$ 7.500 por projeto) e Acompanhamento Contínuo (sob medida). Os valores são iniciais; o investimento final depende do escopo e é confirmado em proposta escrita.",
+      title: "Como funciona o recurso à JARI",
+      body: "A JARI (Junta Administrativa de Recursos de Infrações) é uma instância comum de julgamento de recursos administrativos de trânsito. O recurso deve ser apresentado no prazo e na forma definidos pelo órgão. A plataforma auxilia na redação; o protocolo e o julgamento não são feitos pela Luca.",
     },
     {
-      title: "O que esperar na parceria",
-      body: "Sessões focadas, recomendações sob medida, raciocínio baseado em dados, plano de ação prático, entrega colaborativa com o seu time e, quando fizer sentido, acompanhamento contínuo.",
+      title: "Quais documentos são necessários",
+      body: "Em geral: notificação ou auto de infração, documentos do veículo e do condutor e, quando houver, provas que sustentem a contestação. A lista exata depende do caso e das exigências do órgão.",
     },
     {
-      title: "Prazos e duração",
-      body: "Segundo o FAQ deste site, uma sessão estratégica acontece em cerca de uma semana; um roteiro de crescimento costuma levar de 4 a 8 semanas. A duração exata depende do escopo combinado.",
+      title: "Quais são os prazos para contestação",
+      body: "Os prazos costumam estar na notificação ou nas comunicações oficiais. Eles mudam conforme a etapa (defesa prévia, recurso etc.) e o órgão. Perder o prazo pode impedir a análise do pedido.",
     },
     {
-      title: "Como falar com o time",
-      body: "Use o formulário de contato, o e-mail ou o telefone publicados no site. A Vértice informa que responde em até um dia útil para agendar uma primeira conversa.",
+      title: "Como funciona a segunda instância",
+      body: "Em alguns casos, após decisão da JARI, pode haver recurso a uma instância administrativa seguinte, conforme a legislação e o órgão. Verifique as orientações da decisão recebida. A Luca não garante deferimento em nenhuma instância.",
     },
   ],
 };

@@ -21,7 +21,7 @@ export function Footer() {
             <Logo tone="light" />
             <p className="text-h3 text-white">{brand.tagline}</p>
             <p className="leading-[1.6] text-white/65">{brand.description}</p>
-            <PillButton href="/contato" label="Agendar consultoria" variant="accent" className="mt-1" />
+            <PillButton href="/contato" label="Analisar minha multa" variant="accent" className="mt-1" />
           </div>
 
           <div className="grid gap-9 rounded-[28px] border border-white/10 bg-white/5 p-9 sm:grid-cols-3 lg:w-[752px]">

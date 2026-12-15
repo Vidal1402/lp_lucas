@@ -7,7 +7,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { brand } from "@/content/site";
 
 const welcome =
-  "Olá! Posso tirar dúvidas sobre os serviços, preços, processo e contatos da Vértice com base nesta página. O que você quer saber?";
+  "Olá! Posso tirar dúvidas sobre análise de multas, recursos, prazos, documentos e contatos da Luca — só com o que está nesta página. O que você quer saber?";
 
 export function ServiceChat() {
   const [open, setOpen] = useState(false);
@@ -26,12 +26,12 @@ export function ServiceChat() {
     <div className="fixed right-4 bottom-4 z-50 flex flex-col items-end gap-3 md:right-6 md:bottom-6">
       {open && (
         <section
-          aria-label="Chat de dúvidas sobre a Vértice"
+          aria-label="Chat de dúvidas sobre a Luca"
           className="flex h-[min(560px,70vh)] w-[min(380px,calc(100vw-2rem))] flex-col overflow-hidden rounded-[28px] border border-line bg-white shadow-[0_24px_48px_-24px_rgb(56_73_89/0.35)]"
         >
           <header className="flex items-center justify-between bg-graphite px-4 py-3.5 text-white">
             <div>
-              <p className="font-display text-base font-semibold">Dúvidas sobre a Vértice</p>
+              <p className="font-display text-base font-semibold">Dúvidas sobre a Luca</p>
               <p className="text-xs text-white/70">Respostas só com o conteúdo desta LP</p>
             </div>
             <button

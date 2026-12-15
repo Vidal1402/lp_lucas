@@ -26,7 +26,7 @@ export function Testimonials() {
                 >
                   <Image
                     src={item.image}
-                    alt={`Foto de ${item.name}`}
+                    alt={`Ilustração: ${item.role}`}
                     width={48}
                     height={48}
                     className={`size-12 rounded-full object-cover ring-2 ${featured ? "ring-orange" : "ring-line"}`}

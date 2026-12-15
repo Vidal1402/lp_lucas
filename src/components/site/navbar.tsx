@@ -36,7 +36,7 @@ export function Navbar() {
         </nav>
 
         <div className="hidden xl:block">
-          <PillButton href="/contato" label="Agendar consultoria" />
+          <PillButton href="/contato" label="Analisar minha multa" />
         </div>
 
         <button

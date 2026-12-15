@@ -11,27 +11,27 @@ export type LegalDoc = {
 export const privacyPolicy: LegalDoc = {
   meta: {
     title: "Política de Privacidade",
-    description: "Como a Vértice coleta, usa e protege os dados pessoais que você compartilha com a gente.",
+    description: "Como a Luca trata dados pessoais enviados para análise de multas e contato pelo site.",
   },
   title: "Política de",
   accent: "Privacidade",
-  updated: "14 de dezembro de 2026",
+  updated: "15 de dezembro de 2026",
   sections: [
     {
       title: "Quem somos",
-      body: `A ${brand.legalName} é uma consultoria de negócios e gestão com escritório na ${brand.address}. Esta política explica como tratamos dados pessoais quando você visita o site ou fala com a gente.`,
+      body: `A ${brand.legalName} disponibiliza esta plataforma digital para análise de multas de trânsito e preparação de recursos administrativos. Esta política explica como tratamos dados pessoais quando você visita o site ou fala com a gente.`,
     },
     {
       title: "Dados que coletamos",
-      body: "Quando você envia um formulário, coletamos o que você informa, como nome, e-mail corporativo, empresa, telefone e mensagem. A hospedagem do site também pode registrar dados técnicos, como tipo de navegador e páginas visitadas, para manter o site seguro e funcionando.",
+      body: "Quando você envia um formulário, podemos receber nome, e-mail, telefone, placa ou identificação do veículo, dados da notificação de multa e a mensagem que você escrever. A hospedagem do site também pode registrar dados técnicos, como tipo de navegador e páginas visitadas, para manter o site seguro e funcionando.",
     },
     {
       title: "Como usamos seus dados",
-      body: "Usamos seus dados para responder a contatos, agendar conversas, preparar propostas e prestar os serviços contratados. Não vendemos dados pessoais.",
+      body: "Usamos seus dados para responder contatos, analisar informações da multa quando você solicita, preparar materiais de recurso para sua revisão e melhorar a experiência da plataforma. Não vendemos dados pessoais.",
     },
     {
       title: "Por quanto tempo guardamos",
-      body: "Guardamos os registros de contato apenas pelo tempo necessário para responder e manter um histórico razoável da relação com o cliente, salvo quando a lei exigir um prazo maior.",
+      body: "Guardamos os registros pelo tempo necessário para atender a solicitação e manter um histórico razoável do atendimento, salvo quando a lei exigir prazo maior.",
     },
     {
       title: "Seus direitos",
@@ -47,35 +47,35 @@ export const privacyPolicy: LegalDoc = {
 export const termsOfUse: LegalDoc = {
   meta: {
     title: "Termos e Condições",
-    description: "As condições que valem para quem usa o site da Vértice.",
+    description: "Condições de uso do site e da plataforma Luca para análise de multas e recursos administrativos.",
   },
   title: "Termos e",
   accent: "Condições",
-  updated: "14 de dezembro de 2026",
+  updated: "15 de dezembro de 2026",
   sections: [
     {
       title: "Uso deste site",
-      body: "Ao acessar este site, você concorda com estes termos. O conteúdo é oferecido apenas como informação geral sobre a Vértice e nossos serviços e não constitui consultoria profissional para a situação específica da sua empresa.",
+      body: "Ao acessar este site, você concorda com estes termos. O conteúdo é informativo sobre a plataforma Luca e não substitui orientação jurídica personalizada nem decide o resultado de um recurso administrativo.",
     },
     {
-      title: "Serviços e valores",
-      body: "Os preços exibidos neste site são valores de referência em reais. Escopo, entregas, prazos e valores finais são confirmados em proposta por escrito antes do início do trabalho.",
+      title: "Serviços da plataforma",
+      body: "A Luca auxilia na análise de notificações de multa e na elaboração de recursos administrativos para revisão do usuário. A decisão de protocolar e o julgamento cabem ao motorista e ao órgão competente. Não há garantia de cancelamento de multa.",
+    },
+    {
+      title: "Planos e condições",
+      body: "Formatos de uso descritos no site são referenciais. Valores e condições comerciais, quando aplicáveis, são confirmados no contato antes do início do atendimento.",
     },
     {
       title: "Propriedade intelectual",
-      body: "Todo o conteúdo deste site, incluindo textos, imagens e o nome e a marca Vértice, pertence à Vértice, salvo indicação em contrário. Não o reutilize sem autorização por escrito.",
-    },
-    {
-      title: "Links de terceiros",
-      body: "Links para sites externos são oferecidos por conveniência. Não nos responsabilizamos pelo conteúdo nem pelas práticas desses sites.",
+      body: `Textos, marca e elementos do site pertencem à ${brand.legalName}, salvo indicação em contrário. Não os reutilize sem autorização.`,
     },
     {
       title: "Limitação de responsabilidade",
-      body: "Cuidamos para manter as informações deste site corretas e atualizadas, mas não podemos garantir que estejam completas ou livres de erros.",
+      body: "Cuidamos para manter as informações corretas, mas não garantimos que estejam sempre completas ou atualizadas. Resultados de recursos dependem do órgão julgador e das circunstâncias de cada caso.",
     },
     {
       title: "Contato",
-      body: `Se tiver dúvidas sobre estes termos, escreva para ${brand.email}.`,
+      body: `Dúvidas sobre estes termos: ${brand.email}.`,
     },
   ],
 };

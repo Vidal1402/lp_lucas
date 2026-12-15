@@ -40,23 +40,23 @@ export function LeadForm() {
           <input id="lead-name" name="name" required autoComplete="name" placeholder="Seu nome" className={`${fieldClass} h-[52px]`} value={values.name ?? ""} onChange={(e) => update("name", e.target.value)} />
         </Field>
         <Field label="E-mail *" htmlFor="lead-email">
-          <input id="lead-email" name="email" type="email" required autoComplete="email" placeholder="voce@empresa.com" className={`${fieldClass} h-[52px]`} value={values.email ?? ""} onChange={(e) => update("email", e.target.value)} />
+          <input id="lead-email" name="email" type="email" required autoComplete="email" placeholder="voce@email.com" className={`${fieldClass} h-[52px]`} value={values.email ?? ""} onChange={(e) => update("email", e.target.value)} />
         </Field>
       </div>
 
       <div className="grid gap-[18px] md:grid-cols-2">
-        <Field label="Nome da empresa *" htmlFor="lead-company">
-          <input id="lead-company" name="company" required autoComplete="organization" placeholder="Empresa Ltda." className={`${fieldClass} h-[52px]`} value={values.company ?? ""} onChange={(e) => update("company", e.target.value)} />
+        <Field label="Placa do veículo *" htmlFor="lead-company">
+          <input id="lead-company" name="company" required autoComplete="off" placeholder="ABC1D23" className={`${fieldClass} h-[52px]`} value={values.company ?? ""} onChange={(e) => update("company", e.target.value)} />
         </Field>
-        <Field label="Site (opcional)" htmlFor="lead-site">
-          <input id="lead-site" name="site" autoComplete="url" placeholder="https://" className={`${fieldClass} h-[52px]`} value={values.site ?? ""} onChange={(e) => update("site", e.target.value)} />
+        <Field label="Órgão autuador (opcional)" htmlFor="lead-site">
+          <input id="lead-site" name="site" autoComplete="off" placeholder="Ex.: DETRAN, município, PRF…" className={`${fieldClass} h-[52px]`} value={values.site ?? ""} onChange={(e) => update("site", e.target.value)} />
         </Field>
       </div>
 
-      <Field label="Em que podemos ajudar? *" htmlFor="lead-service">
+      <Field label="O que você precisa? *" htmlFor="lead-service">
         <Select id="lead-service" name="service" required value={values.service ?? ""} onChange={(e) => update("service", e.target.value)}>
           <option value="" disabled>
-            Selecione um serviço
+            Selecione uma opção
           </option>
           {serviceOptions.map((o) => (
             <option key={o.value} value={o.value}>
@@ -66,13 +66,13 @@ export function LeadForm() {
         </Select>
       </Field>
 
-      <Field label="Conte sobre seus objetivos *" htmlFor="lead-message">
-        <textarea id="lead-message" name="message" required minLength={10} placeholder="O que vocês querem alcançar e onde estão travando?" className={`${fieldClass} h-[140px] resize-none`} value={values.message ?? ""} onChange={(e) => update("message", e.target.value)} />
+      <Field label="Sobre a multa *" htmlFor="lead-message">
+        <textarea id="lead-message" name="message" required minLength={10} placeholder="Qual foi a infração, quando recebeu a notificação e o que quer analisar?" className={`${fieldClass} h-[140px] resize-none`} value={values.message ?? ""} onChange={(e) => update("message", e.target.value)} />
       </Field>
 
       <Honeypot />
       <FormError show={status === "error"} message={error} />
-      <SubmitButton ready={ready} loading={status === "loading"} label="Enviar mensagem" />
+      <SubmitButton ready={ready} loading={status === "loading"} label="Começar análise" />
     </form>
   );
 }

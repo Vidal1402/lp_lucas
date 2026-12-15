@@ -15,7 +15,7 @@ export function TeamGrid({ showBio = false }: { showBio?: boolean }) {
             <div className="relative aspect-[268/340] overflow-hidden rounded-[18px]">
               <Image
                 src={member.image}
-                alt={`Retrato de ${member.name}, ${member.role}`}
+                alt={`Ilustração do recurso ${member.name}`}
                 fill
                 sizes="(min-width: 1024px) 268px, 50vw"
                 className="object-cover"

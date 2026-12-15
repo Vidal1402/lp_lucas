@@ -20,9 +20,9 @@ import { HomeFaqJsonLd } from "@/components/seo/json-ld";
 import { ServiceChat } from "@/components/chat/service-chat";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: `Consultoria empresarial e de gestão | ${brand.legalName}`,
+  title: `Recurso de multa e análise de infrações | ${brand.legalName}`,
   description:
-    "Consultoria em estratégia, operações, mercado e transformação digital. Clareza, planos práticos e acompanhamento — fale com a Vértice.",
+    "Analise sua multa de trânsito, veja possíveis fundamentos para contestar e prepare um recurso administrativo com a Luca.",
   path: "/",
   image: "/images/hero.jpg",
 });

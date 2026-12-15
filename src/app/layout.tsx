@@ -32,7 +32,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
   title: {
-    default: `Consultoria empresarial e de gestão | ${brand.legalName}`,
+    default: `Recurso de multa e análise de infrações | ${brand.legalName}`,
     template: `%s | ${brand.legalName}`,
   },
   description: brand.description,
@@ -47,13 +47,13 @@ export const metadata: Metadata = {
     locale: "pt_BR",
     url: absoluteUrl("/"),
     siteName: brand.legalName,
-    title: `Consultoria empresarial e de gestão | ${brand.legalName}`,
+    title: `Recurso de multa e análise de infrações | ${brand.legalName}`,
     description: brand.description,
-    images: [{ url: absoluteUrl("/images/hero.jpg"), alt: `${brand.legalName} — consultoria empresarial` }],
+    images: [{ url: absoluteUrl("/images/hero.jpg"), alt: `${brand.legalName} — análise de multas e recursos` }],
   },
   twitter: {
     card: "summary_large_image",
-    title: `Consultoria empresarial e de gestão | ${brand.legalName}`,
+    title: `Recurso de multa e análise de infrações | ${brand.legalName}`,
     description: brand.description,
     images: [absoluteUrl("/images/hero.jpg")],
   },
