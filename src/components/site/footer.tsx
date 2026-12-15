@@ -1,7 +1,6 @@
-import Link from "next/link";
 import { brand, socialLinks } from "@/content/site";
 import { PillButton } from "@/components/ui/pill-button";
-import { FooterNav } from "./footer-nav";
+import { FooterLegalNav, FooterNav } from "./footer-nav";
 import { Logo } from "./logo";
 
 function Column({ title, children }: { title: string; children: React.ReactNode }) {
@@ -64,14 +63,7 @@ export function Footer() {
 
         <div className="flex flex-col gap-4 border-t border-white/10 pt-6 text-sm text-white/65 sm:flex-row sm:items-center sm:justify-between">
           <p>© 2026 {brand.legalName}. Todos os direitos reservados.</p>
-          <div className="flex gap-6 text-white/80">
-            <Link href="/privacidade" className="hover:text-white">
-              Política de privacidade
-            </Link>
-            <Link href="/termos" className="hover:text-white">
-              Termos de uso
-            </Link>
-          </div>
+          <FooterLegalNav />
         </div>
       </div>
     </footer>

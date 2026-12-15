@@ -22,3 +22,29 @@ export function FooterNav() {
     );
   });
 }
+
+const legalLinks = [
+  { label: "Política de privacidade", href: "/privacidade" },
+  { label: "Termos de uso", href: "/termos" },
+];
+
+export function FooterLegalNav() {
+  const pathname = usePathname();
+  return (
+    <div className="flex gap-6 text-white/80">
+      {legalLinks.map((link) => {
+        const active = isActivePath(pathname, link.href);
+        return (
+          <Link
+            key={link.href}
+            href={link.href}
+            aria-current={active ? "page" : undefined}
+            className={`transition-colors hover:text-white ${active ? "text-white" : ""}`}
+          >
+            {link.label}
+          </Link>
+        );
+      })}
+    </div>
+  );
+}
