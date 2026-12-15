@@ -43,3 +43,39 @@ export const privacyPolicy: LegalDoc = {
     },
   ],
 };
+
+export const termsOfUse: LegalDoc = {
+  meta: {
+    title: "Termos e Condições",
+    description: "As condições que valem para quem usa o site da Vértice.",
+  },
+  title: "Termos e",
+  accent: "Condições",
+  updated: "14 de dezembro de 2026",
+  sections: [
+    {
+      title: "Uso deste site",
+      body: "Ao acessar este site, você concorda com estes termos. O conteúdo é oferecido apenas como informação geral sobre a Vértice e nossos serviços e não constitui consultoria profissional para a situação específica da sua empresa.",
+    },
+    {
+      title: "Serviços e valores",
+      body: "Os preços exibidos neste site são valores de referência em reais. Escopo, entregas, prazos e valores finais são confirmados em proposta por escrito antes do início do trabalho.",
+    },
+    {
+      title: "Propriedade intelectual",
+      body: "Todo o conteúdo deste site, incluindo textos, imagens e o nome e a marca Vértice, pertence à Vértice, salvo indicação em contrário. Não o reutilize sem autorização por escrito.",
+    },
+    {
+      title: "Links de terceiros",
+      body: "Links para sites externos são oferecidos por conveniência. Não nos responsabilizamos pelo conteúdo nem pelas práticas desses sites.",
+    },
+    {
+      title: "Limitação de responsabilidade",
+      body: "Cuidamos para manter as informações deste site corretas e atualizadas, mas não podemos garantir que estejam completas ou livres de erros.",
+    },
+    {
+      title: "Contato",
+      body: `Se tiver dúvidas sobre estes termos, escreva para ${brand.email}.`,
+    },
+  ],
+};
