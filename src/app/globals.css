@@ -29,6 +29,12 @@
     scroll-behavior: smooth;
   }
 
+  /* clip, not hidden: hidden would turn body into a scroll container and break the sticky header */
+  html,
+  body {
+    overflow-x: clip;
+  }
+
   body {
     background: #fff;
     color: var(--color-ink);

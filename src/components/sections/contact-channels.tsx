@@ -23,11 +23,11 @@ export function ContactChannels({ withHours = false }: { withHours?: boolean }) 
           <div className="min-w-0">
             <p className="text-sm text-muted">{label}</p>
             {href ? (
-              <a href={href} className="font-semibold text-ink hover:text-forest">
+              <a href={href} className="font-semibold [overflow-wrap:anywhere] text-ink hover:text-forest">
                 {value}
               </a>
             ) : (
-              <p className="font-semibold text-ink">{value}</p>
+              <p className="font-semibold [overflow-wrap:anywhere] text-ink">{value}</p>
             )}
           </div>
         </li>
