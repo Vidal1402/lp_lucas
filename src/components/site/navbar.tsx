@@ -20,7 +20,7 @@ export function Navbar() {
       <div className="flex h-[72px] items-center justify-between px-5 md:px-10 lg:h-20">
         <Logo />
 
-        <nav aria-label="Principal" className="hidden items-center gap-8 lg:flex">
+        <nav aria-label="Principal" className="hidden items-center gap-8 xl:flex">
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -35,7 +35,7 @@ export function Navbar() {
           ))}
         </nav>
 
-        <div className="hidden lg:block">
+        <div className="hidden xl:block">
           <PillButton href="/contato" label="Agendar consultoria" />
         </div>
 
@@ -45,7 +45,7 @@ export function Navbar() {
           aria-expanded={open}
           aria-controls="mobile-menu"
           onClick={() => setOpen((v) => !v)}
-          className="relative flex size-11 items-center justify-center rounded-full bg-cream lg:hidden"
+          className="relative flex size-11 items-center justify-center rounded-full bg-cream xl:hidden"
         >
           <span
             className={`absolute h-[2px] w-[18px] rounded-full bg-ink transition-transform duration-300 ${
@@ -69,7 +69,7 @@ export function Navbar() {
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-            className="overflow-hidden lg:hidden"
+            className="overflow-hidden xl:hidden"
           >
             <ul className="flex flex-col gap-1 px-5 pt-2 pb-6">
               {[{ label: "Início", href: "/" }, ...navLinks].map((link) => {

@@ -12,7 +12,7 @@ export function HomeHero() {
     <section className="px-2 pt-2 md:px-4 md:pt-4">
       <div className="mx-auto grid max-w-[1440px] gap-9 rounded-[28px] bg-cream px-[18px] pt-8 pb-[18px] md:rounded-[40px] md:p-14 lg:grid-cols-2 lg:items-center lg:gap-14 lg:pl-[72px]">
         <Reveal className="flex flex-col items-start gap-[30px]">
-          <span className="rounded-full bg-white px-3.5 py-2 whitespace-nowrap">
+          <span className="max-w-full rounded-[18px] bg-white px-3.5 py-2 sm:rounded-full sm:whitespace-nowrap">
             <Eyebrow>{hero.eyebrow}</Eyebrow>
           </span>
           <TwoToneTitle as="h1" className="text-h1" title={hero.title} accent={hero.accent} />

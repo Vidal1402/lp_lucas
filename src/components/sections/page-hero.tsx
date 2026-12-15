@@ -27,7 +27,7 @@ export function PageHero({
     <section className="px-2 pt-2 md:px-4 md:pt-4">
       <div className="mx-auto grid max-w-[1440px] gap-6 rounded-[28px] bg-cream p-[18px] pt-8 md:rounded-[36px] md:p-5 lg:grid-cols-[94fr_100fr] lg:items-center lg:gap-14 lg:pl-16">
         <Reveal className="flex flex-col items-start gap-7 lg:py-12">
-          <span className="rounded-full bg-white px-3.5 py-2 whitespace-nowrap">
+          <span className="max-w-full rounded-[18px] bg-white px-3.5 py-2 sm:rounded-full sm:whitespace-nowrap">
             <Eyebrow>{eyebrow}</Eyebrow>
           </span>
           <TwoToneTitle as="h1" className="text-page-title" title={title} accent={accent} />
