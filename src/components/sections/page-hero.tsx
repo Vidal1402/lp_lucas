@@ -18,7 +18,7 @@ export function PageHero({
   title: string;
   accent: string;
   body: string;
-  cta: { label: string; href: string };
+  cta?: { label: string; href: string };
   chip: string;
   image: string;
   imageAlt: string;
@@ -32,7 +32,7 @@ export function PageHero({
           </span>
           <TwoToneTitle as="h1" className="text-page-title" title={title} accent={accent} />
           <p className="text-lead max-w-[500px] text-muted">{body}</p>
-          <PillButton {...cta} />
+          {cta && <PillButton {...cta} />}
         </Reveal>
 
         <Reveal delay={0.1} className="relative aspect-[4/3] overflow-hidden rounded-[22px] md:rounded-[28px] lg:aspect-auto lg:h-[500px]">

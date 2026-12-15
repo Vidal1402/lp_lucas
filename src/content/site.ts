@@ -277,8 +277,8 @@ export const aboutPage = {
     body: "Acreditamos que a melhor consultoria é colaborativa, clara e prática. Por isso cada projeto começa ouvindo de verdade as pessoas, os desafios e as metas.",
     cta: { label: "Trabalhe com a gente", href: "/contato" },
     chip: "Clareza. Calma. Real.",
-    image: "/images/about-hero.jpg",
-    imageAlt: "Equipe conversando em pé diante de um quadro de ideias",
+    image: "/images/sobre-hero.jpg",
+    imageAlt: "Equipe reunida em volta de uma mesa de reuniões com laptops",
   },
   mission: {
     eyebrow: "Nossa missão",
@@ -487,5 +487,49 @@ export const teamPage = {
     accent: "para o nosso time?",
     body: "Conte no que você está trabalhando e indicamos o consultor e o formato certos para começar.",
     button: { label: "Fale com a equipe", href: "/contato" },
+  },
+};
+
+export const budgetOptions = [
+  { value: "nao-sei", label: "Ainda não sei" },
+  { value: "ate-5k", label: "Até R$ 5 mil" },
+  { value: "5k-20k", label: "R$ 5 mil a R$ 20 mil" },
+  { value: "20k-50k", label: "R$ 20 mil a R$ 50 mil" },
+  { value: "50k-mais", label: "Acima de R$ 50 mil" },
+];
+
+export const contactPage = {
+  meta: {
+    title: "Contato",
+    description: "Fale com a Vértice por formulário, e-mail ou telefone. Respondemos em até um dia útil.",
+  },
+  hero: {
+    eyebrow: "Fale com a gente",
+    title: "Vamos falar sobre o que vem a seguir",
+    accent: "para o seu negócio.",
+    body: "Conte um pouco sobre suas metas ou o desafio que você está enfrentando. Lemos a sua mensagem e respondemos em até um dia útil.",
+    chip: "Resposta em até um dia útil",
+    image: "/images/contact-hero.jpg",
+    imageAlt: "Aperto de mãos entre duas pessoas em uma mesa de reunião",
+  },
+  details: {
+    eyebrow: "Canais de contato",
+    title: "Vai ser bom",
+    accent: "falar com você.",
+    intro: "Prefere e-mail ou telefone? Fale direto com o time pelos canais abaixo.",
+  },
+  form: {
+    title: "Envie uma mensagem",
+  },
+  office: {
+    eyebrow: "Localização",
+    title: "Visite nosso",
+    accent: "escritório.",
+    intro: "Vai nos encontrar pessoalmente? Avise antes para combinarmos um horário.",
+    cta: { label: "Agendar uma reunião", href: "#formulario" },
+    image: "/images/office.jpg",
+    imageAlt: "Sala de reuniões com mesa redonda e vista para a cidade",
+    line1: "Av. Paulista, 1500, 12º andar",
+    line2: "São Paulo, SP 01310-200",
   },
 };

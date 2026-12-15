@@ -1,14 +1,36 @@
 import { z } from "zod";
-import { serviceOptions } from "@/content/site";
+import { budgetOptions, serviceOptions } from "@/content/site";
 
 const serviceValues = serviceOptions.map((o) => o.value) as [string, ...string[]];
+const budgetValues = budgetOptions.map((o) => o.value) as [string, ...string[]];
+
+const name = z.string("Informe seu nome.").trim().min(2, "Informe seu nome.").max(120);
+const email = z.email("Informe um e-mail válido.").max(200);
+const message = z.string("Escreva sua mensagem.").trim().min(10, "Conte um pouco mais sobre o seu objetivo.").max(4000);
+const service = z.enum(serviceValues, "Escolha um serviço.");
+
 export const leadSchema = z.object({
-  name: z.string().trim().min(2, "Informe seu nome.").max(120),
-  email: z.email("Informe um e-mail válido.").max(200),
-  company: z.string().trim().min(1, "Informe o nome da empresa.").max(160),
+  name,
+  email,
+  company: z.string("Informe o nome da empresa.").trim().min(1, "Informe o nome da empresa.").max(160),
   site: z.string().trim().max(300).optional().default(""),
-  service: z.enum(serviceValues, "Escolha um serviço."),
-  message: z.string().trim().min(10, "Conte um pouco mais sobre o seu objetivo.").max(4000),
+  service,
+  message,
 });
 
-export type Lead = z.infer<typeof leadSchema>;
+export const contactSchema = z.object({
+  name,
+  email,
+  company: z.string().trim().max(160).optional().default(""),
+  phone: z.string().trim().max(40).optional().default(""),
+  service,
+  budget: z.enum(budgetValues, "Escolha uma faixa de orçamento."),
+  message,
+  consent: z.literal("on", "Aceite a Política de Privacidade para enviar."),
+});
+
+export type FormKind = "inquiry" | "contact";
+
+export function schemaFor(kind: unknown) {
+  return kind === "contact" ? contactSchema : leadSchema;
+}

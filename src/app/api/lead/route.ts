@@ -1,5 +1,5 @@
 import { HONEYPOT_FIELD } from "@/lib/honeypot";
-import { leadSchema } from "@/lib/lead";
+import { schemaFor } from "@/lib/lead";
 
 export async function POST(request: Request) {
   let body: unknown;
@@ -14,7 +14,8 @@ export async function POST(request: Request) {
     return Response.json({ ok: true });
   }
 
-  const parsed = leadSchema.safeParse(body);
+  const kind = (body as Record<string, unknown> | null)?.form;
+  const parsed = schemaFor(kind).safeParse(body);
   if (!parsed.success) {
     return Response.json(
       { ok: false, error: parsed.error.issues[0]?.message ?? "Dados inválidos." },
@@ -23,7 +24,7 @@ export async function POST(request: Request) {
   }
 
   // TODO: encaminhar o lead (e-mail, CRM ou planilha) antes de ir para produção.
-  console.info("[lead]", { ...parsed.data, receivedAt: new Date().toISOString() });
+  console.info("[lead]", { form: kind === "contact" ? "contact" : "inquiry", ...parsed.data, receivedAt: new Date().toISOString() });
 
   return Response.json({ ok: true });
 }
