@@ -134,8 +134,8 @@ export const home = {
     accent: "Mais clareza para recorrer.",
     intro: "Contestação de multa não precisa ser um labirinto. A plataforma automatiza a leitura da notificação e ajuda a transformar informação em um recurso administrativo revisável.",
     badge: { value: "4", label: "Etapas claras até o recurso" },
-    image: "/images/why-burocracia.jpg",
-    imageAlt: "Profissional sobrecarregado com papéis e pastas em uma mesa de trabalho",
+    image: "/images/why-burocracia-v2.jpg",
+    imageAlt: "Profissional cercado por papéis e documentos voando em um escritório caótico",
     items: [
       { title: "Análise antes do pagamento", body: "Entenda a notificação e veja se há pontos relevantes para uma contestação administrativa." },
       { title: "Automação com linguagem simples", body: "A plataforma lê e organiza os dados da infração sem exigir conhecimento técnico ou jurídico." },
