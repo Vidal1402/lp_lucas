@@ -40,8 +40,8 @@ export function HomeHero() {
 
         <Reveal delay={0.1} className="relative aspect-[338/417] overflow-hidden rounded-[24px] sm:aspect-[604/580] md:rounded-[30px] lg:aspect-auto lg:h-[580px]">
           <Image
-            src="/images/hero.jpg"
-            alt="Consultores conversando em um escritório"
+            src="/images/hero-multa.jpg"
+            alt="Agente de trânsito entregando multa a motorista preocupado dentro do carro em via urbana"
             fill
             priority
             sizes="(min-width: 1024px) 604px, 100vw"

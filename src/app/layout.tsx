@@ -49,13 +49,13 @@ export const metadata: Metadata = {
     siteName: brand.legalName,
     title: `Recurso de multa e análise de infrações | ${brand.legalName}`,
     description: brand.description,
-    images: [{ url: absoluteUrl("/images/hero.jpg"), alt: `${brand.legalName} — análise de multas e recursos` }],
+    images: [{ url: absoluteUrl("/images/hero-multa.jpg"), alt: `${brand.legalName} — análise de multas e recursos` }],
   },
   twitter: {
     card: "summary_large_image",
     title: `Recurso de multa e análise de infrações | ${brand.legalName}`,
     description: brand.description,
-    images: [absoluteUrl("/images/hero.jpg")],
+    images: [absoluteUrl("/images/hero-multa.jpg")],
   },
   robots: {
     index: true,

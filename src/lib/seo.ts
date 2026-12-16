@@ -14,7 +14,7 @@ export function buildPageMetadata({
   title,
   description,
   path,
-  image = "/images/hero.jpg",
+  image = "/images/hero-multa.jpg",
   noIndex = false,
 }: PageMetaInput): Metadata {
   const url = absoluteUrl(path);

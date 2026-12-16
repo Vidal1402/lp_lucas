@@ -24,7 +24,7 @@ export const metadata: Metadata = buildPageMetadata({
   description:
     "Analise sua multa de trânsito, veja possíveis fundamentos para contestar e prepare um recurso administrativo com a Luca.",
   path: "/",
-  image: "/images/hero.jpg",
+  image: "/images/hero-multa.jpg",
 });
 
 export default function Home() {
